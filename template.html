@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生物科學專題研究・完整版｜麗山高中研方專題課程全紀錄</title>
+<meta name="description" content="麗山高中生物專題研究課程完整版教學文章：對照 252 頁課程簡報，收錄全部文字與 {{PHOTOS}} 張照片與圖表，含十大實作環節、研究主題、發表與競賽、評量、檢核表與自我測驗。">
+<style>
+:root{
+  --green:#0e5c4a;--green-2:#14795f;--green-3:#e8f1ed;
+  --amber:#b4762a;--amber-2:#fbf3e4;
+  --ink:#1f272b;--muted:#5f6d72;--line:#e2ddd2;--paper:#fbf9f4;--card:#fff;
+  --radius:10px;--maxw:1220px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Hiragino Sans TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;
+  font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4,.serif{font-family:"Noto Serif TC","Songti TC","PingFang TC","Microsoft JhengHei",serif;font-weight:700;letter-spacing:.01em}
+a{color:var(--green-2);text-decoration:none;border-bottom:1px solid rgba(20,121,95,.28)}
+a:hover{border-bottom-color:var(--green-2)}
+img{max-width:100%;display:block}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green),var(--amber));z-index:99}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(6,50,41,.96),rgba(6,50,41,.68) 52%,rgba(8,42,37,.90)),url(images/p137_0.jpg) center 45%/cover no-repeat}
+.hero-inner{max-width:var(--maxw);margin:0 auto;padding:84px 28px 54px}
+.kicker{font-size:13.5px;letter-spacing:.2em;color:#cfe6dc;margin-bottom:18px;font-weight:500}
+.hero h1{font-size:clamp(32px,5vw,56px);line-height:1.28;margin:0 0 10px}
+.hero .sub{font-size:clamp(17px,2vw,22px);color:#f2e9d8;font-family:"Noto Serif TC","Songti TC",serif;margin:0 0 22px;font-weight:500}
+.hero p.lead{max-width:760px;color:#e6f0eb;font-size:16px;line-height:1.95;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{font-size:13px;padding:5px 13px;border:1px solid rgba(255,255,255,.34);border-radius:999px;color:#f3f7f4;background:rgba(255,255,255,.07)}
+
+/* layout */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:52px;align-items:start}
+nav.toc{position:sticky;top:22px;font-size:14px;line-height:1.55;border-left:2px solid var(--line);padding:4px 0 4px 18px;max-height:calc(100vh - 50px);overflow:auto}
+nav.toc .label{font-size:11.5px;letter-spacing:.18em;color:var(--muted);margin-bottom:10px}
+nav.toc a{display:block;color:#4a565a;border:0;padding:4px 0;transition:.15s}
+nav.toc a:hover{color:var(--green)}
+nav.toc a.active{color:var(--green);font-weight:700}
+nav.toc a .n{color:var(--amber);font-size:12px;margin-right:6px;font-variant-numeric:tabular-nums}
+nav.toc a.sub{padding-left:18px;font-size:13px;color:#6a767a}
+nav.toc .grp{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+
+article{padding:52px 0 70px;min-width:0}
+section.part{margin:0 0 54px;scroll-margin-top:20px}
+.part-head{border-top:3px double var(--line);padding-top:20px;margin-bottom:22px}
+.part-no{font-size:12px;letter-spacing:.24em;color:var(--amber);font-weight:700;display:block;margin-bottom:6px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.4;margin:0}
+h2 .en{display:block;font-size:12px;letter-spacing:.16em;color:var(--muted);font-weight:500;margin-top:8px}
+h3{font-size:20.5px;margin:34px 0 10px;line-height:1.5;scroll-margin-top:20px}
+h3::before{content:"";display:inline-block;width:8px;height:8px;background:var(--amber);margin-right:10px;vertical-align:3px;border-radius:2px}
+h4{font-size:17px;margin:24px 0 6px;color:var(--green)}
+p{margin:0 0 15px}
+.lead-para{font-size:18.5px;line-height:1.95;color:#2c383d}
+ul,ol{margin:0 0 16px;padding-left:1.35em}
+li{margin:4px 0}
+strong{color:#122f28;font-weight:700}
+mark{background:linear-gradient(transparent 58%,#f6e3b6 58%);color:inherit;padding:0 2px}
+
+/* figure / photo */
+figure{margin:24px 0}
+figure img{width:100%;border-radius:8px;background:#ece8df}
+figcaption{font-size:13.2px;line-height:1.7;color:var(--muted);margin-top:7px;padding-left:2px}
+figcaption::before{content:attr(data-page) "　";color:var(--amber);font-weight:700;font-variant-numeric:tabular-nums}
+.gallery{display:grid;gap:16px 14px;margin:22px 0 28px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.g-photo{grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:12px}
+.gallery figure{margin:0}
+.gallery img{aspect-ratio:4/3;object-fit:cover;width:100%;cursor:zoom-in}
+.gallery figure.tall img{aspect-ratio:3/4}
+.g-photo figcaption{font-size:12.2px;line-height:1.55}
+.g-photo figcaption::before{content:attr(data-page) "　";color:#9a8f7a;font-weight:600}
+
+/* topics */
+.topic{margin:26px 0 30px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.topic-title{font-size:17px;margin:0 0 3px;color:#1b2e29}
+.topic-title::before{display:none}
+.topic-sub{font-size:13.4px;color:var(--muted);margin:0 0 8px}
+.topic-note{font-size:14.6px;line-height:1.85;color:#3c4a4e;margin:0 0 12px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}
+.shots img{aspect-ratio:4/3;object-fit:cover;border-radius:6px;cursor:zoom-in;width:100%}
+.pg{display:inline-block;font-size:11.5px;font-weight:700;color:var(--amber);border:1px solid #eadfc9;background:#fdf8ee;border-radius:4px;padding:1px 6px;margin-right:8px;vertical-align:2px;letter-spacing:.04em}
+
+/* boxes */
+.box{border-radius:var(--radius);padding:18px 20px;margin:22px 0;font-size:15.6px;line-height:1.85}
+.box .t{font-weight:700;font-size:12px;letter-spacing:.14em;margin-bottom:7px;display:block}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--green-3);border-left:4px solid var(--green-2)}
+.key .t{color:var(--green)}
+.warn{background:#fdf1ef;border-left:4px solid #b8452f}
+.warn .t{color:#9c3722}
+.tip{background:var(--amber-2);border-left:4px solid var(--amber)}
+.tip .t{color:#8a5a1c}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:26px 0;
+  font-family:"Noto Serif TC","Songti TC",serif;font-size:17.5px;line-height:1.95;color:#2a3a36}
+.quote .who{display:block;margin-top:10px;font-size:12.8px;color:var(--muted);font-family:inherit}
+
+/* table */
+.table-wrap{overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14.4px;line-height:1.7;min-width:560px}
+caption{caption-side:top;text-align:left;padding:13px 15px 0;font-size:13px;color:var(--muted)}
+caption::before{content:attr(data-label) "　";color:var(--amber);font-weight:700}
+th,td{padding:10px 13px;border-bottom:1px solid #eee9df;vertical-align:top;text-align:left}
+thead th{background:#f3f0e8;font-weight:700;color:#22312d;font-size:13.8px;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#fcfbf8}
+td strong{color:var(--green)}
+
+/* checklist / quiz */
+.check{list-style:none;padding:0;margin:14px 0}
+.check li{position:relative;padding-left:28px;margin:6px 0;font-size:15.2px}
+.check li::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border:1.6px solid #b9b2a4;border-radius:3px;background:#fff}
+details{border:1px solid var(--line);border-radius:8px;padding:11px 15px;margin:9px 0;background:#fff}
+details summary{cursor:pointer;font-weight:600;color:var(--green);font-size:14.5px;list-style:none}
+details summary::-webkit-marklet{display:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"▸ ";color:var(--amber)}
+details[open] summary::before{content:"▾ "}
+details p{margin:9px 0 2px;font-size:15px;color:#3a474b}
+
+/* misc */
+.howto{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px}
+.card .tag{font-size:11.5px;letter-spacing:.12em;color:var(--amber);font-weight:700;display:block;margin-bottom:5px}
+.card h4{margin:0 0 6px;font-size:15.8px;color:var(--ink)}
+.card p{font-size:14px;line-height:1.72;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;margin:24px 0}
+.step{padding:14px 18px;border-bottom:1px solid #f1ede4;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.step:nth-child(odd){border-right:1px solid #f1ede4}
+.step:nth-last-child(-n+2){border-bottom:0}
+.step .no{font-family:"Noto Serif TC",serif;font-size:19px;color:var(--amber);line-height:1.3;font-weight:700}
+.step h4{margin:0 0 2px;font-size:15.2px;color:var(--ink)}
+.step p{margin:0;font-size:13.4px;color:var(--muted);line-height:1.65}
+.timeline{border-left:2px solid var(--line);margin:22px 0;padding-left:22px}
+.tl-item{position:relative;margin-bottom:18px}
+.tl-item::before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2.5px solid var(--green-2)}
+.tl-item .when{font-size:12.4px;letter-spacing:.08em;color:var(--amber);font-weight:700}
+.tl-item h4{margin:2px 0 3px;font-size:16px}
+.tl-item p{font-size:14.6px;color:#455257;margin:0}
+.toc-note{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+
+footer{border-top:1px solid var(--line);margin-top:16px;padding:30px 0 50px;font-size:13.4px;color:var(--muted);line-height:1.9}
+footer strong{color:#3c4a4e}
+.top{position:fixed;right:20px;bottom:20px;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.25s;border:0}
+.top.show{opacity:.92;pointer-events:auto}
+
+
+/* page index */
+.pidx{columns:2;column-gap:26px;margin:18px 0 8px;font-size:13.2px;line-height:1.5}
+.pi{display:block;break-inside:avoid;padding:4px 0;border-bottom:1px dotted #e6e1d6;color:#40504f}
+.pi b{color:var(--amber);font-variant-numeric:tabular-nums;margin-right:6px;font-size:12px}
+@media (max-width:700px){.pidx{columns:1}}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(12,20,18,.93);display:none;place-items:center;z-index:200;padding:28px;cursor:zoom-out}
+#lb.show{display:grid}
+#lb img{max-width:96vw;max-height:88vh;width:auto;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+#lb .cap{position:absolute;left:0;right:0;bottom:14px;text-align:center;color:#dfe8e4;font-size:13px;padding:0 20px}
+#lb .x{position:absolute;top:14px;right:18px;color:#fff;font-size:26px;line-height:1;opacity:.8}
+
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr;gap:0}
+  nav.toc{position:static;max-height:none;border-left:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin-top:26px;column-count:2;column-gap:26px}
+  nav.toc .label{column-span:all}
+  nav.toc .grp{border-top:0;margin-top:0;padding-top:0}
+  nav.toc a.sub{padding-left:0;font-size:12.6px}
+  article{padding-top:34px}
+  .howto{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step:nth-child(odd){border-right:0}
+  .step:nth-last-child(2){border-bottom:1px solid #f1ede4}
+  .hero-inner{padding:60px 22px 40px}
+  .wrap{padding:0 22px}
+  .g-photo{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .gallery,.g-photo,.shots{grid-template-columns:1fr 1fr;gap:8px}
+  .g-photo figcaption{font-size:11.4px}
+  .topic{padding:12px}
+}
+@page{size:A4;margin:14mm 13mm}
+@media print{
+  body{background:#fff;font-size:10pt;line-height:1.6;color:#000}
+  #bar,nav.toc,.top,.chips,#lb{display:none!important}
+  .layout{display:block}.wrap{padding:0}
+  .hero{background:#fff!important;color:#000;border-bottom:2.5pt solid #0e5c4a}
+  .hero-inner{padding:0 0 10pt}
+  .hero h1{color:#0e5c4a;font-size:25pt}
+  .hero .sub{color:#2b3a36;font-size:12pt}
+  .hero p.lead{color:#333;font-size:9.4pt;max-width:none}
+  .kicker{color:#6b7a75}
+  article{padding:0}
+  section.part{margin-bottom:20pt}
+  h2,h3,h4{page-break-after:avoid}
+  .part-head{page-break-inside:avoid;page-break-after:avoid}
+  figure,.box,.table-wrap,.topic,.quote,.steps{page-break-inside:avoid}
+  figure img{max-height:120mm;width:auto;max-width:100%;margin:0 auto}
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(45mm,1fr));gap:8pt;justify-content:start}
+  .gallery figure{max-width:95mm}
+  .g-photo{grid-template-columns:repeat(auto-fit,minmax(40mm,1fr))}
+  .gallery img{max-height:none!important;width:100%!important;margin:0}
+  .shots{grid-template-columns:repeat(auto-fit,minmax(37mm,1fr))}
+  table{font-size:8.6pt;min-width:0}
+  thead{display:table-header-group}
+  details{border:0;padding:0;margin:2pt 0 8pt;background:none;page-break-inside:avoid}
+  details>summary{display:block;font-size:9.4pt;color:#0e5c4a;margin-bottom:2pt}
+  details>summary::before{content:"▸ ";color:#b4762a}
+  details.ans-only>summary{display:none}
+  details p{display:block!important;font-size:9.2pt;color:#2f3c40;margin:2pt 0 0}
+  details p::before{content:"答：";font-weight:700;color:#0e5c4a}
+  .pidx{columns:3;column-gap:8mm;font-size:7.8pt;line-height:1.4}
+  footer{font-size:8.4pt;line-height:1.5;page-break-inside:avoid}
+  a{color:#000;border:0}
+}
+
+/* ===== 分頁閱讀、工具列、搜尋 ===== */
+:root{--fs:1;--tb:56px}
+body{font-size:calc(17px * var(--fs))}
+.topbar{position:sticky;top:0;z-index:80;background:rgba(251,249,244,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-row{max-width:var(--maxw);margin:0 auto;padding:7px 22px 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;white-space:nowrap;color:#183b33;letter-spacing:.02em;order:1}
+.brand .b2{font-size:10.5px;color:#8a7a5c;border:1px solid #ddd2bd;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px;font-family:"Noto Sans TC",sans-serif;font-weight:500}
+.tb-note{order:1;font-size:12px;color:#8a7a5c;letter-spacing:.02em;white-space:nowrap}
+.tabs{display:flex;gap:3px;overflow-x:auto;flex:1 0 100%;order:3;min-width:0;scrollbar-width:none;padding:2px 0 4px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid transparent;border-radius:999px;padding:5px 11px;font-size:13.2px;color:#4c5a5e;background:none;cursor:pointer;white-space:nowrap;font-family:inherit}
+.tab:hover{background:#f0ece3}
+.tab[aria-selected="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.tab .tn{font-size:10.5px;opacity:.7;margin-right:4px;font-variant-numeric:tabular-nums}
+.tools{display:flex;align-items:center;gap:7px;flex:0 0 auto;order:2;margin-left:auto}
+.searchbox{position:relative;display:flex;align-items:center}
+.searchbox input{width:216px;padding:7px 26px 7px 27px;border:1px solid #d9d2c3;border-radius:999px;background:#fff;font-size:13.2px;color:#22312d;font-family:inherit}
+.searchbox input:focus{outline:none;border-color:var(--green-2);box-shadow:0 0 0 3px rgba(20,121,95,.12)}
+.searchbox input::-webkit-search-cancel-button{display:none}
+.sicon{position:absolute;left:9px;font-size:15px;color:#9a8f7a;pointer-events:none}
+.qclear{position:absolute;right:3px;border:0;background:none;font-size:16px;color:#9a8f7a;cursor:pointer;padding:2px 6px;line-height:1}
+.fontctl{display:flex;align-items:center;border:1px solid #d9d2c3;border-radius:999px;background:#fff;overflow:hidden}
+.fontctl button{border:0;background:none;padding:6px 9px;font-size:12.4px;color:#3e4c50;cursor:pointer;font-family:inherit}
+.fontctl button:hover{background:#f3f0e8}
+.fontctl .pct{font-variant-numeric:tabular-nums;color:#8a7a5c;min-width:44px}
+.tbtn{border:1px solid #d9d2c3;background:#fff;border-radius:999px;padding:6px 12px;font-size:12.4px;color:#3e4c50;cursor:pointer;font-family:inherit;white-space:nowrap}
+.tbtn:hover{background:#f3f0e8}
+.tbtn[aria-expanded="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+
+.panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 34px rgba(0,0,0,.09);max-height:74vh;overflow:auto;z-index:79}
+.panel-inner{max-width:var(--maxw);margin:0 auto;padding:12px 22px 18px}
+.res-head{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
+.res{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #f2eee5;padding:9px 8px;border-radius:6px;cursor:pointer;font-family:inherit}
+.res:hover,.res.on{background:#f2f7f3}
+.res .crumb{display:block;font-size:11.5px;color:var(--amber);font-weight:700;margin-bottom:2px}
+.res .snip{display:block;font-size:14px;line-height:1.65;color:#33413f}
+.res mark{background:#ffe08a;color:inherit;padding:0 1px;border-radius:2px}
+.nores{padding:16px 8px;color:var(--muted);font-size:14px}
+.outgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 26px}
+.outcol h5{margin:0 0 6px;font-size:13px;color:var(--amber);letter-spacing:.08em}
+.outcol a{display:block;font-size:13.6px;color:#3e4c50;border:0;padding:3px 0;line-height:1.5}
+.outcol a:hover{color:var(--green)}
+.outcol a.page-link{font-weight:700;color:var(--green);margin-bottom:3px}
+
+.page{display:none}
+.page.active{display:block;animation:pg .2s ease}
+@keyframes pg{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
+body:not(.home) .hero{display:none}
+body:not(.last) footer{display:none}
+.pageoutline{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+.pageoutline .pol-label{font-size:11.5px;letter-spacing:.14em;color:var(--muted);margin-right:2px;align-self:center}
+.pageoutline a{font-size:12.4px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#4d5c60;background:#fff;border-bottom:1px solid var(--line)}
+.pageoutline a:hover{border-color:var(--green-2);color:var(--green)}
+.pagenav{display:flex;gap:12px;margin:34px 0 6px;border-top:1px solid var(--line);padding-top:16px}
+.pagenav a{flex:1;border:1px solid var(--line);border-radius:10px;padding:11px 14px;background:#fff;color:#33413f;border-bottom:1px solid var(--line)}
+.pagenav a:hover{border-color:var(--green-2)}
+.pagenav a.next{text-align:right}
+.pagenav .lbl{display:block;font-size:11.5px;color:var(--muted)}
+.pagenav .ttl{font-weight:700;font-size:14.5px;color:var(--green)}
+mark.hit{background:#ffe08a;color:inherit;padding:0 1px;border-radius:2px}
+.flash{animation:flash 1.8s ease}
+@keyframes flash{0%{background:#fff1c9}70%{background:#fff9ea}100%{background:transparent}}
+h3,h4,p,li,figure,details,.table-wrap{scroll-margin-top:78px}
+
+/* 字級：以 em 隨 --fs 縮放 */
+.hero .kicker{font-size:.79em}
+.hero h1{font-size:clamp(1.9em,5vw,3.3em)}
+.hero .sub{font-size:clamp(1em,2vw,1.3em)}
+.hero p.lead{font-size:.94em}
+.chip{font-size:.76em}
+.lead-para{font-size:1.09em}
+h2{font-size:clamp(1.4em,3vw,1.9em)}
+h2 .en{font-size:.7em}
+h3{font-size:1.2em}
+h4{font-size:1em}
+.box{font-size:.92em}
+.quote{font-size:1.03em}
+table{font-size:.85em}
+caption{font-size:.76em}
+figcaption{font-size:.78em}
+.g-photo figcaption{font-size:.72em}
+.topic-title{font-size:1em}
+.topic-sub{font-size:.79em}
+.topic-note{font-size:.86em}
+.step h4{font-size:.9em}
+.step p{font-size:.79em}
+.step .no{font-size:1.1em}
+.card p{font-size:.82em}
+.card h4{font-size:.93em}
+.card .tag{font-size:.68em}
+details summary{font-size:.85em}
+details p{font-size:.88em}
+.check li{font-size:.9em}
+footer{font-size:.79em}
+.pidx{font-size:.78em}
+.tl-item p{font-size:.86em}
+.tl-item h4{font-size:.94em}
+.tl-item .when{font-size:.73em}
+.toc-note{font-size:.74em}
+.pg{font-size:.68em}
+
+
+@media (max-width:1100px){
+  .brand .b2{display:none}
+  .tb-note{display:none}
+  .searchbox input{width:170px}
+}
+@media (max-width:860px){
+  .tb-row{gap:7px;padding:6px 14px 4px}
+  .brand{font-size:14px}
+  .tools{gap:6px}
+  .searchbox input{width:150px}
+  .fontctl .pct{min-width:40px}
+  .pageoutline{margin-bottom:16px}
+  .pagenav{flex-direction:column}
+}
+@media (max-width:620px){
+  .tools{width:100%;justify-content:space-between}
+  .searchbox{flex:1}
+  .searchbox input{width:100%}
+  .fontctl button{padding:6px 7px}
+  .tbtn{padding:6px 9px}
+}
+@media print{
+  body{font-size:10pt}
+  footer{display:block!important}
+  .topbar,.pageoutline,.pagenav,#bar,.top,#lb{display:none!important}
+  .page{display:block!important;animation:none}
+  .hero{display:block!important}
+  body:not(.home) .hero{display:block!important}
+}
+
+
+/* diagram & plan grid (2026 更新) */
+figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 10px}
+.diagram-scroll{overflow-x:auto}
+.diagram svg{display:block;width:100%;min-width:620px;height:auto}
+.plan-grid table{min-width:880px;font-size:13.6px;line-height:1.6}
+.plan-grid th[scope=row]{white-space:nowrap;font-family:"Noto Serif TC",serif;color:var(--green)}
+.plan-grid ol{margin:0;padding-left:1.25em}
+.plan-grid li{margin:1px 0}
+.plan-grid tr.r-prog td{background:#fffbe0}
+.plan-grid tr.r-check td{background:#eef8e6}
+.plan-grid tr.r-comp td{background:#eaf3fb}
+.plan-grid td.empty{color:#b5ad9c;text-align:center}
+.plan-grid .hot{color:#b8452f}
+.plan-grid .adv{color:#6a3ea1}
+.plan-grid p.adv{margin:8px 0 2px;font-weight:700;font-size:12.6px;letter-spacing:.06em}
+.note-src{font-size:13.4px;color:var(--muted)}
+@media print{.diagram svg{min-width:0}.plan-grid table{min-width:0;font-size:7.8pt}}
+
+/* 照片放大（2026.12：上課投影用） */
+.gallery{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g-photo{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.gallery img{height:auto}
+.g-photo figcaption{font-size:13px}
+.shots{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.shots img{height:auto}
+.gallery img:hover,.shots img:hover{outline:3px solid var(--amber);outline-offset:-3px}
+.gallery img,.shots img{aspect-ratio:4/3;object-fit:contain;background:#efebe2}
+#lb{padding:10px}
+#lb img{width:98vw;height:86vh;max-width:none;max-height:none;object-fit:contain;box-shadow:none;border-radius:0}
+#lb .no{position:absolute;top:14px;left:18px;color:#fff;font-size:15px;opacity:.85;font-variant-numeric:tabular-nums}
+#lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:96px;border:0;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:48px;line-height:1;cursor:pointer}
+#lb .nav:hover{background:rgba(255,255,255,.25)}
+#lb .prev{left:10px}#lb .next{right:10px}
+#lb .cap{font-size:15px}
+@media (max-width:560px){.gallery,.g-photo,.shots{grid-template-columns:1fr}#lb .nav{width:40px;height:70px;font-size:34px}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<div class="topbar" id="topbar">
+  <div class="tb-row">
+    <div class="brand">生物科學專題研究<span class="b2">完整版</span></div>
+    <span class="tb-note">8 章・252 頁・{{PHOTOS}} 張照片</span>
+    <div class="tabs" id="tabs" role="tablist" aria-label="章節分頁"></div>
+    <div class="tools">
+      <div class="searchbox">
+        <span class="sicon" aria-hidden="true">⌕</span>
+        <input id="q" type="search" placeholder="搜尋關鍵字…" autocomplete="off" aria-label="搜尋文章關鍵字">
+        <button id="qclear" class="qclear" type="button" aria-label="清除搜尋" hidden>×</button>
+      </div>
+      <div class="fontctl" role="group" aria-label="字級調整">
+        <button id="fsDown" type="button" aria-label="縮小字級">A−</button>
+        <button id="fsPct" class="pct" type="button" aria-label="重設字級">100%</button>
+        <button id="fsUp" type="button" aria-label="放大字級">A＋</button>
+      </div>
+      <button id="fsBtn" class="tbtn" type="button" aria-label="切換全螢幕">全螢幕</button>
+      <button id="outlineBtn" class="tbtn" type="button" aria-label="開啟目錄" aria-expanded="false">目錄</button>
+    </div>
+  </div>
+  <div class="panel" id="results" hidden></div>
+  <div class="panel" id="outline" hidden></div>
+</div>
+
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="kicker">臺北市立麗山高中・研方專題校本課程・完整版</div>
+    <h1>生物科學專題研究</h1>
+    <p class="sub">從一個好奇，到一份能被檢驗的研究成果</p>
+    <p class="lead">這一版把 252 頁課程簡報從頭到尾讀完、重寫、補齊：每一頁的文字都收進來，每一張照片都放上去，並在每個段落標出對應的簡報頁碼（如 <span class="pg" style="color:#f6e3b6;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.08)">p.28</span>），讓你可以一邊讀、一邊回頭核對原始簡報。全文分成七個部分：導讀、課程設計、十個實作環節、評量、教學歷程、資源，最後是可直接使用的檢核表與自我測驗；附錄再把 252 頁逐頁列成索引。</p>
+    <div class="chips">
+      <span class="chip">對照 252 頁簡報</span>
+      <span class="chip">{{PHOTOS}} 張照片與圖表</span>
+      <span class="chip">七個部分・32 節</span>
+      <span class="chip">預習／複習／備審皆可用</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="content">
+
+
+<!-- ============ 0 ============ -->
+<section class="part page" id="p0" data-tab="導讀">
+  <div class="part-head">
+    <span class="part-no">PART 0</span>
+    <h2>導讀：這門課是一條產線，不是一門學科<span class="en">HOW TO READ THE COMPLETE EDITION</span></h2>
+  </div>
+
+  <p class="lead-para">把生物專題想成「多上一點生物」，你會做得很痛苦；把它想成一條從問題走到成果的產線，你就會知道每一步為什麼存在。</p>
+
+  <p>這門課真正的內容不是課本第幾章，而是「怎麼把一個好奇，變成一個別人可以檢驗的答案」。所以它有一組很不像上課的規定：題目自己找、老師不會先給你；每週要跟老師坐下來討論；實驗要寫日誌；做出來的東西要報名比賽、公開展示。這些規定看似零散，其實都在服務同一件事——<mark>讓你的研究站得住腳，而且說得清楚</mark>。</p>
+
+  <p>這份完整版依原始簡報的順序與頁碼重組。你在文中看到的每個 <span class="pg">p.28</span> 標記，就是該段內容在簡報裡的頁次；照片的圖說也標了頁碼。你可以把它當成「簡報的文字化＋解說版」：簡報上只有一行字的地方，這裡補上「為什麼」與「怎麼做」；簡報上只有照片的地方，這裡補上「這張照片在示範什麼」。</p>
+
+  <div class="howto">
+    <div class="card">
+      <span class="tag">第一次讀</span>
+      <h4>先建立地圖</h4>
+      <p>讀 PART 1 與 PART 3，把「三階段、六個時段、六次發表」記住。其餘先看圖，之後再回頭讀字。</p>
+    </div>
+    <div class="card">
+      <span class="tag">要交東西前</span>
+      <h4>直接查對應節</h4>
+      <p>計畫書看 2.5、日誌看 2.8、海報與口頭看 4.4。每節都有「常見錯誤」可以逐條對照。</p>
+    </div>
+    <div class="card">
+      <span class="tag">考前與備審</span>
+      <h4>用檢核表與測驗</h4>
+      <p>PART 6 有完整檢核清單、20 題自我測驗與名詞小辭典，適合考前掃一遍、面試前複習。</p>
+    </div>
+  </div>
+
+  <div class="box key">
+    <span class="t">開場先記住三件事</span>
+    <ol>
+      <li><strong>題目是自己的。</strong>老師不會先給你題目；你要先選出幾個方向，再透過文獻與討論把它縮小成「做得完」的問題。</li>
+      <li><strong>進度是被檢查的。</strong>每個階段都有對應產出：構想書 → 20 篇文獻 → 計畫書 → 計畫簡報 → 進度報告 → 成果簡報 → 海報／影片／專刊。</li>
+      <li><strong>成果要對外。</strong>完成一個段落就要報名科展、獎助計畫或發表；參賽與發表列入學期成績，這是實作型課程和知識型課程最大的差別。</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 1 ============ -->
+<section class="part page" id="p1" data-tab="課程設計">
+  <div class="part-head">
+    <span class="part-no">PART 1 ・ p.2–p.8</span>
+    <h2>課程規劃與設計：三階段、六時段、十環節<span class="en">CURRICULUM DESIGN</span></h2>
+  </div>
+
+  <p>簡報的前八頁是整門課的「設計圖」：先講目標，再講架構，接著說明三個階段各自的任務，最後給出時程表與十個實作環節。這八頁值得反覆讀，因為後面兩百多頁都是在證明這張設計圖怎麼運作。</p>
+
+  <h3 id="p1-1">1.1 課程目標：兩句話，四種能力</h3>
+  <p>簡報把目標寫成兩段。第一段是態度與習慣：「發展科學教育，培養學生科學的態度，運用科學的方法，由『做中學』以增進創造思考和解決問題的能力，養成終身學習和研究發展的良好習慣。」第二段是具體能力：「激發學生研究興趣，培養學生體察週遭環境、發現問題、蒐集分析資料、設計實驗、操作驗證、歸納演繹、撰寫報告等實驗研究的能力。」</p>
+
+  <p>把這兩段拆開來看，其實是四種能力，而且順序不能顛倒：</p>
+  <ol>
+    <li><b>看見問題。</b>體察週遭環境、發現問題——這是研究的起點，也是最難教的一項。</li>
+    <li><b>找到方法。</b>蒐集分析資料、設計實驗、操作驗證——這是可以被訓練的技術。</li>
+    <li><b>說出結論。</b>歸納演繹、撰寫報告——沒有這一步，研究成果只存在你腦子裡。</li>
+    <li><b>留下習慣。</b>終身學習、研究發展——這門課真正的長期效果。</li>
+  </ol>
+
+  <p>注意最後一項「撰寫報告」被放在能力清單的末尾，而不是「附加工作」。在簡報的設計裡，寫報告和做實驗是同一件事的兩半：你必須一邊做、一邊記、一邊想「這要怎麼講給別人聽」，實驗才會變成研究。</p>
+
+  <h3 id="p1-2">1.2 校本課程架構：從新生營到專題進階</h3>
+  <p>課程不是孤立的兩學分，而是麗山高中「研方專題」校本課程鏈的一段。簡報的架構圖把這條鏈畫成一條往右上升的階梯：最下層是年段（新生營與新生訓練、高一上、高一下、高二上、高二下），上面一層是能力與學分（基礎能力、研究方法、專題研究、專題進階），再往上是一格一格逐學期往上走的課程，中間的箭頭則標出四個能力進程：<b>建基 → 探索 → 專研 → 分流</b>。</p>
+
+  <p>學分結構在圖中標得很清楚：<b>基礎能力</b>靠彈性學習（新生營的密集課程、簡報力）；<b>研究方法</b>是多元選修 4 學分；<b>專題研究</b>是校訂必修 6 學分（2+3+1）；<b>專題進階</b>是多元選修 2 學分。階梯上的領域探索一／二、專題初探上／下、專題研究與專題發表、專題進階與科學素養，就是這些學分逐學期展開的樣子。換句話說，學校不是只給你三節課，而是用一整條課程鏈在養一個研究題目。</p>
+
+  <p>這張圖最實用的讀法是「由左往右看時間、由下往上看層次」。剛入學的你站在「建基」那一格，等到高二下，你站的位置叫「分流」：有人帶著成果走向科展與小論文，有人把研究經驗帶進大學科系選擇。中間那幾階不是選修，是必經。</p>
+
+  <figure class="diagram" id="fig-arch">
+  <div class="diagram-scroll">
+  <svg viewBox="0 250 1440 750" role="img" aria-labelledby="arch-t arch-d" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <title id="arch-t">麗山高中研方專題校本課程架構圖</title>
+    <desc id="arch-d">由下往上：年段（新生營與新生訓練、高一上、高一下、高二上、高二下）；學分與課程（彈性學習：基礎能力；多元選修4學分：研究方法；校訂必修6學分(2+3+1)：專題研究；多元選修2學分：專題進階）；階梯課程依序為密集課程與簡報力、領域探索一二、專題初探上下、專題研究與專題發表、專題進階與科學素養；能力進程為建基、探索、專研、分流。</desc>
+    <g font-size="30" text-anchor="middle" fill="#1f272b">
+      <!-- 階梯 -->
+      <rect x="1222" y="258" width="210" height="92" fill="#d9d9d9" stroke="#555"/>
+      <text x="1327" y="294">專題進階</text><text x="1327" y="336">科學素養</text>
+      <rect x="575" y="352" width="647" height="93" fill="#f8cbad" stroke="#555"/>
+      <line x1="790" y1="352" x2="790" y2="445" stroke="#999" stroke-dasharray="3 4"/>
+      <line x1="1113" y1="352" x2="1113" y2="445" stroke="#999" stroke-dasharray="3 4"/>
+      <text x="682" y="410">專題研究</text><text x="951" y="410">專題研究</text>
+      <text x="1167" y="388">專題</text><text x="1167" y="432">發表</text>
+      <rect x="358" y="445" width="217" height="93" fill="#ffd966" stroke="#555"/>
+      <line x1="466" y1="445" x2="466" y2="538" stroke="#999" stroke-dasharray="3 4"/>
+      <text x="412" y="480">專題</text><text x="412" y="526">初探上</text>
+      <text x="520" y="480">專題</text><text x="520" y="526">初探下</text>
+      <rect x="143" y="538" width="215" height="92" fill="#ffff00" stroke="#555"/>
+      <line x1="250" y1="538" x2="250" y2="630" stroke="#555"/>
+      <text x="196" y="574">領域</text><text x="196" y="618">探索一</text>
+      <text x="304" y="574">領域</text><text x="304" y="618">探索二</text>
+      <rect x="10" y="632" width="133" height="93" fill="#fff2cc" stroke="#555"/>
+      <text x="76" y="668">密集課程</text><text x="76" y="712">簡報力</text>
+      <line x1="1432" y1="350" x2="1432" y2="725" stroke="#555"/>
+      <!-- 能力進程 -->
+      <g font-size="34" font-weight="700" fill="#b8452f">
+        <path d="M612 700 V608 H770" fill="none" stroke="#f2e600" stroke-width="12"/>
+        <text x="678" y="668">建基</text>
+        <path d="M795 655 V565 H950" fill="none" stroke="#f0b400" stroke-width="12"/>
+        <text x="858" y="622">探索</text>
+        <path d="M977 610 V520 H1133" fill="none" stroke="#bfbfbf" stroke-width="12"/>
+        <text x="1040" y="577">專研</text>
+        <path d="M1158 565 V475 H1314" fill="none" stroke="#1ccf9a" stroke-width="12"/>
+        <text x="1222" y="532">分流</text>
+      </g>
+      <!-- 能力與學分 -->
+      <rect x="10" y="725" width="133" height="93" fill="#fff" stroke="#555"/>
+      <text x="76" y="762">基礎能力</text><text x="76" y="806" fill="#c00000">彈性學習</text>
+      <rect x="143" y="725" width="432" height="93" fill="#ffff00" stroke="#555"/>
+      <text x="359" y="762">研究方法</text><text x="359" y="806" fill="#2e7d32">多元選修4學分</text>
+      <rect x="575" y="725" width="647" height="93" fill="#f8cbad" stroke="#555"/>
+      <text x="898" y="762">專題研究</text><text x="898" y="806" fill="#c00000">校訂必修6學分(2+3+1)</text>
+      <rect x="1222" y="725" width="210" height="93" fill="#d9d9d9" stroke="#555"/>
+      <text x="1327" y="762">專題進階</text><text x="1327" y="806" font-size="27" fill="#2e7d32">多元選修2學分</text>
+      <!-- 年段 -->
+      <rect x="10" y="818" width="133" height="172" fill="#fff" stroke="#555"/>
+      <text x="76" y="866">新生營</text><text x="76" y="952">新生訓練</text>
+      <rect x="143" y="818" width="323" height="172" fill="#dae3f3" stroke="#555"/><text x="304" y="916">高一上</text>
+      <rect x="466" y="818" width="324" height="172" fill="#bdd7ee" stroke="#555"/><text x="628" y="916">高一下</text>
+      <rect x="790" y="818" width="323" height="172" fill="#e2efda" stroke="#555"/><text x="951" y="916">高二上</text>
+      <rect x="1113" y="818" width="319" height="172" fill="#c5e0b4" stroke="#555"/><text x="1272" y="916">高二下</text>
+    </g>
+  </svg>
+  </div>
+  <figcaption data-page="p.3">麗山高中研方專題校本課程架構（依簡報 p.3 重繪）。由下往上依序是年段、學分與課程、逐學期往上走的階梯，以及「建基 → 探索 → 專研 → 分流」四個能力進程。</figcaption>
+</figure>
+
+
+  <h3 id="p1-3">1.3 三階段課程的相關性：基礎、核心、進階</h3>
+  <p>簡報用三頁分別說明三個階段的角色，措辭很精準，值得逐句看。</p>
+
+  <p><b>「專題初探」為基礎課程。</b>授課內容是進行生物科學研究時所需要的基礎知識與能力，例如「科學方法」、「資料檢索基礎」、「觀察、提出問題、演繹假說能力之訓練」。目的很明確：讓學生進入「專題研究」課程、真正投入生物科學研究時，已經具備基本能力。換句話說，初探不要求你做出結果，它要求你<b>學會怎麼開始</b>。</p>
+
+  <p><b>「專題研究」為核心課程。</b>處理的是研究時會遇到的難題與所需知識，例如「實驗設計學」、「實驗數據分析與整理」、「生物統計方法」、「實驗圖表製作」、「生物實驗常用之電腦軟體介紹」、「口頭、書面報告之發表訓練」。這一階段開始，你會發現課堂教的每一項技術，都在為你自己的題目服務。</p>
+
+  <p><b>「專題進階」為進階課程。</b>教學生如何把科學研究成果發表出去：論文寫作能力教學、論文發表撰寫指導、研究成果影片拍攝、科展科學競賽指導。它的重點不是再做一個新實驗，而是把已經做完的研究<b>整理成可以交給別人檢驗的形式</b>。</p>
+
+  <!--G:4-6:三階段課程說明-->
+
+  <div class="box tip">
+    <span class="t">為什麼要分成三段？</span>
+    <p>因為「做研究」是三種不同性質的工作疊在一起：知道怎麼問（初探）、知道怎麼做（研究）、知道怎麼講（進階）。多數人失敗不是因為不聰明，而是把三件事同時做，結果每件都只做一半。就像運動訓練：初探是基本動作與體能，研究是實戰與戰術，進階是賽後分析與接受採訪。你不會叫一個剛學會運球的人去打冠軍賽，也很少有人會在比賽後拒絕受訪——但在專題裡，真的有同學「實驗做完就消失」，把最後一哩路放掉。</p>
+  </div>
+
+  <h3 id="p1-4">1.4 課程規劃與設計：三條線同時走</h3>
+  <p>簡報第七頁是整份文件裡最該印出來貼在桌上的表。它把「研究進度」、「學習檢核」、「科學比賽」三條線放在同一個時間軸上，橫軸是六個時段：高一上、高一下、高二暑假、高二上、高二寒假、高二下（選課）。</p>
+
+  <p>讀這張表要看出兩件事。第一，<b>每個時段的「研究進度」都是動詞</b>——確定、找、整理、準備、進行、收集、修正、分析、製作、完成、撰寫、發表。它不是名詞清單，而是一串動作。第二，<b>競賽報名時間反過來決定了你什麼時候必須把題目定下來</b>：高一下三月就要報名中學生獎助計畫與科教館專題計畫，那時你的實驗通常還沒做完，只有計畫書。這就是為什麼計畫書要在寒假寫完。</p>
+
+  <div class="table-wrap plan-grid">
+    <table>
+      <caption data-label="表 1">課程規劃與設計：研究進度、學習檢核、科學比賽三條線（依簡報 p.7 重製）</caption>
+      <thead><tr><th>階段</th><th>高一上</th><th>高一下</th><th>高二暑假</th><th>高二上</th><th>高二寒假</th><th>高二下（選課）</th></tr></thead>
+      <tbody>
+        <tr class="r-prog"><th scope="row">研究進度</th>
+          <td><ol><li>確定主題</li><li>找好資源</li><li>文獻整理</li><li>實驗準備</li></ol></td>
+          <td><ol><li>前驅實驗</li><li>實驗進行</li><li>收集數據</li><li>實驗修正</li></ol></td>
+          <td><ol><li>實驗進行</li><li>收集數據</li><li>實驗修正</li></ol></td>
+          <td><ol><li>整理數據</li><li>分析數據</li><li>製作圖表</li></ol></td>
+          <td><ol><li>實驗延伸</li><li>收集數據</li><li>分析數據</li><li>製作圖表</li></ol></td>
+          <td><ol><li>完成研究</li><li>論文撰寫</li><li>論文發表</li></ol></td></tr>
+        <tr class="r-check"><th scope="row">學習檢核</th>
+          <td><ol><li>構想書</li><li>20 篇文獻</li></ol></td>
+          <td><ol><li>計畫書</li><li>計畫簡報</li></ol></td>
+          <td><ol><li>進度報告</li></ol></td>
+          <td><ol><li>進度簡報</li><li>成果簡報</li></ol></td>
+          <td><ol><li>進度報告</li></ol></td>
+          <td><ol><li>成果海報</li><li>研究影片</li><li>成果專刊</li></ol></td></tr>
+        <tr class="r-comp"><th scope="row">科學比賽</th>
+          <td class="empty">—</td>
+          <td><ol><li>中學生獎助計畫報名</li><li>科教館專題計畫報名</li><li>旺宏科學獎報名</li><li>全國小論文比賽</li></ol></td>
+          <td><ol><li>青培期中研習營</li></ol></td>
+          <td><ol><li>中學生獎助計畫決賽</li><li>青培期末報告</li><li>旺宏決賽</li><li>台灣國際科展報名</li><li>小論文比賽</li></ol></td>
+          <td><ol><li>台灣國際科展決賽</li></ol></td>
+          <td><ol><li><b class="hot">校內科展比賽</b></li><li>全國小論文比賽</li><li>旺宏科學獎</li></ol>
+            <p class="adv">專題進階</p><ol start="4" class="adv"><li>中獎、青培</li><li>北市科展比賽</li><li>全國科展比賽</li><li>台灣國際科展</li></ol></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="note-src">表中「科學比賽」一列的各項，依簡報原表逐格對應；高二下欄紫色的「專題進階」項目，是選修專題進階的同學才會參加的比賽。</p>
+
+  
+  <h3 id="p1-5">1.5 專題實驗的十個環節</h3>
+  <p>簡報第八頁把實作拆成十個環節：研究小組、實驗主題、教授指導、文獻整理、實驗規劃、實驗進行、實驗記錄、尊重生命、成果發表、權利義務。這十項不是十個作業，而是<b>十個會互相回頭修正的關卡</b>——文獻讀完可能改題目，前驅實驗失敗可能改方法，日誌寫不下去通常代表實驗設計有問題。</p>
+
+  <div class="steps">
+    <div class="step"><div class="no">01</div><div><h4>研究小組</h4><p>1–3 人編組，先講好分工，也要先確認科展的人員規定。</p></div></div>
+    <div class="step"><div class="no">02</div><div><h4>實驗主題</h4><p>自己找題目，再靠文獻把它縮小成「做得完」的問題。</p></div></div>
+    <div class="step"><div class="no">03</div><div><h4>教授指導</h4><p>主動聯繫校外實驗室，補足學校沒有的設備與技術。</p></div></div>
+    <div class="step"><div class="no">04</div><div><h4>文獻整理</h4><p>至少 20 篇，整理成可比較的矩陣表，不是 20 個 PDF。</p></div></div>
+    <div class="step"><div class="no">05</div><div><h4>實驗規劃</h4><p>寒假寫計畫書：假說、變因、對照、時程、經費。</p></div></div>
+    <div class="step"><div class="no">06</div><div><h4>實驗進行</h4><p>課後、假日與寒暑假施作；每週跟老師討論一次。</p></div></div>
+    <div class="step"><div class="no">07</div><div><h4>實驗記錄</h4><p>親筆日誌、當場書寫、逐頁編號；這是比賽的門票。</p></div></div>
+    <div class="step"><div class="no">08</div><div><h4>尊重生命</h4><p>妥善照顧、減少用量、處理死亡個體，並心存感謝。</p></div></div>
+    <div class="step"><div class="no">09</div><div><h4>成果發表</h4><p>每完成一個段落就報名競賽或發表，不能等「完美」。</p></div></div>
+    <div class="step"><div class="no">10</div><div><h4>權利義務</h4><p>師徒制的責任：主動回報、遵守指導、對自己的研究負責。</p></div></div>
+  </div>
+
+  
+  <p>接下來 PART 2 會一節一節展開這十個環節。建議的讀法是：先讀你現在正在做的那一節，再往前後各讀一節——因為這些環節會互相牽動，只讀一節很容易做出「看起來完成了、其實接不下去」的東西。</p>
+</section>
+
+<!-- ============ 2 ============ -->
+<section class="part page" id="p2" data-tab="十個環節">
+  <div class="part-head">
+    <span class="part-no">PART 2 ・ p.9–p.79</span>
+    <h2>專題實驗的十個環節：從組隊到成果發表<span class="en">TEN STEPS OF A PROJECT</span></h2>
+  </div>
+
+  <p>這七十頁是整份簡報的主體，也是學生實際會卡住的地方。簡報的順序很有邏輯：先組隊、再找題目、找資源（教授與文獻）、做規劃、做實驗、寫紀錄、談倫理、發表成果、談權利義務。每一節我都保留簡報的原始說法，再補上「實務上會遇到什麼」。</p>
+
+  <h3 id="p2-1">2.1 研究小組：1 到 3 人的最小戰隊</h3>
+  <p>簡報寫得很清楚：學生可以 1 至 3 人組成一個研究小組，從事特定主題的研究。研究小組可以自行配對組合，也會考量組員彼此的能力與個性等，作不同的安排與規劃。最後一句是關鍵：「要報名參加科學展覽必須事先規劃人員。」</p>
+
+  <p>為什麼人數上限是 3？因為科展對作者人數與身分有規定，也因為指導老師能給的討論時間有限。三人以內，每個人都有可以被指認的工作；超過三人，通常會出現「掛名但不做事」的狀況，這在口試時很容易被問出來。</p>
+
+  <p>分組最常見的三種錯誤：<b>（一）三人都是好朋友，但沒有人擅長統計或繪圖</b>；<b>（二）一人做全部，另外兩人只在報告時出現</b>；<b>（三）到了報名科展才發現人數或年級不符</b>。建議在學期初就寫下「主要負責人＋備援人」的分工表，例如：主題與文獻（A，備援 B）、實驗與紀錄（B，備援 C）、數據與圖表（C，備援 A）、發表與簡報（輪流）。這張表不是為了管人，是為了在你請假、段考、生病時，研究還能繼續。</p>
+
+  <p>簡報的照片裡可以看到典型的小組運作：有人站在海報前解說、有人指著圖表補充、有人負責記錄。這不是天生的默契，是練出來的。</p>
+
+  <!--G:9-10:研究小組與科展海報討論-->
+
+  <h3 id="p2-2">2.2 實驗主題：從「有趣」縮小到「做得完」</h3>
+  <p>這是整門課最難、也最容易被誤解的一節。簡報的規定是：<b>學生必須自己先選定幾個科學研究主題。</b>指導老師不會先給予特定主題，必須自己想的題目要具有創意、深度與研究應用價值、可行性（最好有實驗室可提供支援）。如果在一定的期限內還無法確定主題，或者設定的主題無法再繼續研究下去，指導老師會與學生討論後，給予其他類型的題目。</p>
+
+  <p>「老師會給題目」這句話常被斷章取義。它發生的條件是：<b>你已經試過、而且試到卡住</b>。它不是「開學兩週還沒想法就等老師救援」。從課程設計來看，換題目是最後手段，因為前面的文獻、場勘、預實驗都會歸零。</p>
+
+  <p>簡報接著用三頁補充「選題的遊戲規則」，這三頁合起來就是一份選題檢查表：</p>
+
+  <h4>（1）作品必須立在課綱與素養之上（p.12）</h4>
+  <p>全國科展展覽的原則是：學生參展作品內容依現行課程綱要內容及其所涉獵科學素養為基礎，進行科學研究。這句話的意思是，評審會期待你的研究「看得出高中生的知識基礎」——不是要你模仿大學實驗室，而是要你能解釋每一個測量背後的原理。</p>
+
+  <h4>（2）決定主題後，先做功課（p.13）</h4>
+  <p>簡報的「全國科展研究指導提示」寫著：決定研究主題後，應主動蒐集與主題相關之參考資料——</p>
+  <ul>
+    <li>瞭解類似主題，別人曾利用之材料、方法，以及已研究至何種程度。</li>
+    <li>分析各有關資料相似點與不同點，決定是否有可改進的項目。</li>
+    <li>根據分析資料結果，擬定研究計畫。</li>
+  </ul>
+  <p>這三步其實就是「文獻回顧」的迷你版。注意它的順序：先了解別人做到哪，再找可改進的地方，最後才寫計畫。很多同學反過來——先寫計畫，再找文獻來「背書」，結果題目早就重複了。</p>
+
+  <h4>（3）選題的三個現實條件（p.14）</h4>
+  <p>簡報列了三點：可選擇生活周邊具生活性之研究主題；應具有自然生態、重視研究倫理之觀念，維護生物生存及健康；鼓勵充分利用學校或社區中現有器材設備資源。這三句話分別對應「動機」、「倫理」與「可行性」，正好是高中專題最常陣亡的三個原因。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 1">好題目的四個條件（依簡報原則整理成檢核）</caption>
+      <thead><tr><th>條件</th><th>具體問法</th><th>不合格的樣子</th></tr></thead>
+      <tbody>
+        <tr><td><strong>可檢驗</strong></td><td>能不能寫成「如果……則……」的假說？</td><td>「探討生物的多樣性之美」——無法否證</td></tr>
+        <tr><td><strong>可測量</strong></td><td>你的依變數用什麼單位？怎麼量？</td><td>「觀察牠喜不喜歡」——沒有操作型定義</td></tr>
+        <tr><td><strong>有對照</strong></td><td>控制組是什麼？重複幾次？</td><td>只做一組、只做一次</td></tr>
+        <tr><td><strong>做得完</strong></td><td>材料、設備、季節、倫理審查來得及嗎？</td><td>需要三年資料、需要昂貴儀器、需要罕見物種</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>還有一個實用技巧叫「往下一層」。題目通常有三層：現象（What）、機制（How）、功能或應用（Why／So what）。例如看到盾蝸牛殼上有毛，現象是「有毛」，機制是「毛怎麼長出來、由什麼基因控制」，功能是「毛對保溼、偽裝或天敵有什麼用」。高中階段最適合做的是<b>功能層</b>，因為它可以設計比較組，而且不需要昂貴設備。</p>
+
+  <p>最後，簡報把「參觀科展海報、請教上一屆生專學長姊」列為正式活動。這不是客套行程，而是最快的選題方法：你會看到「題目長什麼樣」、「海報怎麼排」、「評審問什麼」。看的時候不要只看標題，要看他們的「方法」與「圖表」怎麼安排。</p>
+
+  <!--G:11-15:實驗主題與科展選題-->
+
+  <h3 id="p2-3">2.3 教授指導：自己打電話，自己開口</h3>
+  <p>簡報寫著：學生選定特定主題後，自己（小組）必須至校外尋求教授指導與進行相關研究，以增加實驗的廣度與深度。原因很現實——學校沒有太多的儀器、設備可以給予支援；若沒有申請到計畫補助，大部分的研究設備及經費必須尋求校外實驗室的支援，或者申請研究獎助計畫。</p>
+
+  <p>這一節的兩張照片很有意思：一張是學生坐在辦公室打電話，桌上放著一張寫滿字的講稿；另一張的圖說是「自己要想好跟教授說明的語詞」。課程把「打電話」當成一項要教的技能，因為多數同學卡住的不是勇氣，而是<b>沒有準備好三十秒內講清楚我是誰、想做什麼、需要什麼</b>。</p>
+
+  <div class="box tip">
+    <span class="t">三十秒電話腳本（可照抄修改）</span>
+    <p>「教授您好，我是麗山高中二年級學生○○○。我們在生物專題課讀到您 2023 年關於○○的研究，特別是○○那一段。我們想延伸做○○，目前能在學校完成的是○○，需要借用貴實驗室的○○設備。想請教您，這樣的設計可行嗎？如果方便，我們可以寄一頁計畫書給您，也可以配合您的時間過去拜訪。」</p>
+    <p>三個關鍵：<b>讀過對方的研究</b>（不是亂槍打鳥）、<b>說得出自己能做什麼</b>（不是全部丟給教授）、<b>留下可回覆的聯絡方式與一頁資料</b>。</p>
+  </div>
+
+  <p>實務上，「找教授」不是一次電話就結束，而是一段關係的開始。常見的流程是：查實驗室網頁 → 讀兩三篇論文 → 寄一封簡短 email（附一頁構想）→ 約時間拜訪 → 帶著作業流程去討論 → 每次實驗後回報 → 報告與論文掛名、致謝。簡報裡就有一張科展作品的致謝頁，寫著「感謝中研院○○教授、○○學姊」以及「為實驗付出生命的 44 隻小鼠」——<b>致謝不是客套，是研究倫理的一部分</b>。</p>
+
+  <p>也要誠實面對限制：不是每個題目都找得到教授，也不是每個教授都有空。備案有三條：申請研究獎助計畫（如中學生獎助、科教館專題計畫）、使用學校或社區現有器材、把題目調整成「不需要那台儀器也能回答」的版本。這三條路，簡報在後面的「權利義務」與「競賽」章節也都會再提到。</p>
+
+  <!--G:16-20:教授指導與聯繫-->
+
+  <h3 id="p2-4">2.4 文獻整理：20 篇是低標，不是高標</h3>
+  <p>簡報的規定是：選定研究主題後，必須去網路或圖書館找與研究相關的文獻（每一主題至少 20 篇）。找到相關文獻後必須整理成 1 份文獻探討整理報告，於期末繳交，以做為高一專題初探的學期成績評量依據，也作為撰寫研究報告的參考文獻。</p>
+
+  <p>「20 篇」不是隨便訂的數字。它大約是一個高中生在一學期內，能夠「讀懂並整理」的上限；少於 20 篇，你很難看出這個領域的爭議在哪；多於 20 篇，通常會開始重複。重點不是數量，而是<b>你有沒有能力把 20 篇壓縮成一張表</b>。</p>
+
+  <p>建議的讀法是三層：先 2 篇綜述（review）建立地圖 → 再 5 到 8 篇原始研究（original article）看方法 → 其餘補足特定子題。一篇原始研究用 30 分鐘讀完的方法是：標題與摘要（3 分鐘）→ 所有圖表與圖說（10 分鐘）→ 方法段的材料與測量方式（10 分鐘）→ 討論段的第一段與最後一段（7 分鐘）。</p>
+
+  <p>簡報的照片是一份真實的文獻整理報告：封面、組員、指導老師，內頁是一張表格，列出編號、作者年份、期刊、研究主題、研究方法與主要結果。這種「文獻矩陣」比一篇一篇寫心得有用，因為你可以橫著比較「誰用什麼方法、得到什麼結論、留下什麼空白」——那條空白，就是你的題目。</p>
+
+  <div class="box warn">
+    <span class="t">文獻階段的三個地雷</span>
+    <ul>
+      <li><b>只讀中文科普。</b>科普文章可以入門，但不能當作方法與數據的來源。</li>
+      <li><b>把綜述當原始數據。</b>綜述的數字是二手引用，引用時要回頭找原始論文。</li>
+      <li><b>下載了卻沒讀。</b>20 個 PDF 不等於 20 篇文獻；沒有寫進矩陣表的，等於沒讀。</li>
+    </ul>
+  </div>
+
+  <!--G:21-22:文獻整理與報告-->
+
+  <h3 id="p2-5">2.5 實驗規劃：把想法寫成一份可以執行的計畫書</h3>
+  <p>簡報的流程是：設定好研究主題且與校外教授討論實驗後，寒假期間必須著手撰寫研究計畫書。撰寫計畫書需參考所蒐集的參考文獻，深入回顧前人的研究內容與結果，再來說明自己要探討的問題與研究目的。規劃時需考量實驗方法、器材、藥品與設備的支援，不能天馬行空。規畫完畢需再與老師討論，確定其實際可執行程度。</p>
+
+  <p>這段話有兩個時間點很重要：<b>寒假</b>（因為高一下三月就要報名比賽）與<b>與老師討論</b>（因為你自己判斷的「可執行」通常太樂觀）。計畫書不是作文，是施工圖；判斷寫得好不好，有一個很簡單的測試——把計畫書交給另一位同學，他有沒有辦法照著做一次？如果他要一直問你「所以一天餵幾次」「溫度幾度」「幾隻算一組」，那就代表你的方法還沒寫完。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 2">研究計畫書的八個區塊</caption>
+      <thead><tr><th>區塊</th><th>要寫什麼</th><th>常見問題</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 背景</strong></td><td>這個現象為什麼重要？前人做到哪？</td><td>寫成課本摘要，沒有指向「缺口」</td></tr>
+        <tr><td><strong>2 問題與目的</strong></td><td>一句話說清楚你要回答什麼</td><td>問題太多，像一份購物清單</td></tr>
+        <tr><td><strong>3 假說</strong></td><td>可被否證的預測</td><td>寫成「我想知道……」而不是預測</td></tr>
+        <tr><td><strong>4 材料</strong></td><td>物種、來源、數量、飼養或栽培條件</td><td>沒寫來源與數量，無法估算工期</td></tr>
+        <tr><td><strong>5 方法與變因</strong></td><td>自變、依變、控制變因、對照組、重複數</td><td>只有步驟，沒有變因表</td></tr>
+        <tr><td><strong>6 時程</strong></td><td>以週為單位，標出卡關風險</td><td>樂觀估計，沒有備案</td></tr>
+        <tr><td><strong>7 經費與支援</strong></td><td>藥品、耗材、儀器、校外實驗室</td><td>忽略交通與家長同意</td></tr>
+        <tr><td><strong>8 參考文獻</strong></td><td>格式一致、可回溯</td><td>只列網址、沒有作者年份</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="p2-6">2.6 實驗進行：把實驗排進你真正擁有的時間</h3>
+  <p>簡報寫著：規劃好研究內容與步驟，且找好校外實驗室支援後，即可以利用課後、例假日及寒暑假至學校或校外實驗室進行專題實驗。每一週的專題研究課程需跟老師討論研究內容與遭遇問題、解決之道。簡報還特別標了「實驗加強」時段：暑假七月前兩週、八月後兩週。</p>
+
+  <p>為什麼要標這兩段？因為那是全年唯一「沒有其他課、可以連續做實驗」的窗口。生物實驗常常不是一次做完，而是要「連續觀察七天」「等牠們適應兩週」「連續採樣一個月」——只有這種連續時段才做得到。</p>
+
+  <p>實驗進行中最常見的卡關不是技術，而是排程：生物材料有季節、儀器要排隊、藥品要採購、動物實驗要送審。這些都不會寫在你的實驗步驟裡，但都會吃掉你的時間。建議在計畫書的時程表上，直接標出「如果這件事延遲兩週，後果是什麼」，並預先寫好備案。</p>
+
+  <div class="box key">
+    <span class="t">每週一次的三個問題</span>
+    <p>跟老師討論時，不要只報告「我做了什麼」，試著用三句話開場：<b>（1）上週我完成了什麼；（2）目前卡在哪裡；（3）我打算怎麼解，需要老師幫什麼。</b>這三句會讓討論從「進度報告」變成「共同解決問題」，也是後面「權利義務」所說的師徒制能不能運作的關鍵。</p>
+  </div>
+
+  <!--G:23-26:實驗規劃與進行-->
+
+  <h3 id="p2-7">2.7 二十二個研究主題：看見「好題目」長什麼樣</h3>
+  <p>簡報用二十四頁（p.27–p.50）展示了歷屆學生的研究主題。這一段是整份文件最有價值的部分之一，因為它把「抽象的選題原則」變成一張張看得懂的照片。底下依簡報頁序完整收錄，總共二十二個題目。</p>
+
+  <p>把它們排在一起看，你會發現一件事：<b>它們都不大，但都很具體。</b>沒有一個題目試圖解決「臺灣的生態問題」，每一個題目都只問一種生物、一個行為、一個構造、一個功能。這正是高中專題能成功的規模。</p>
+
+  <!--G:27:第二屆生專・校園生態研究-->
+
+  <!--T:28-33-->
+
+  <!--G:34:盤古蟾蜍變態歷程（背部側視圖）-->
+
+  <!--T:35-50-->
+
+  <h4>從二十二個題目看四種研究類型</h4>
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 3">題目類型與對應的資源需求</caption>
+      <thead><tr><th>類型</th><th>例子</th><th>主要能力</th><th>最大的風險</th></tr></thead>
+      <tbody>
+        <tr><td><strong>生態與行為</strong></td><td>青蛙、壁虎、和尚蟹、蝌蚪、蛛網、果蠅</td><td>野外觀察、行為編碼、長期監測</td><td>季節與天氣；動物不出現就沒數據</td></tr>
+        <tr><td><strong>形態與物理</strong></td><td>盾蝸牛殼毛、卷鬚彈簧、藤本彎曲、葉序</td><td>測量、影像分析、材料力學概念</td><td>測量精度；個體差異大</td></tr>
+        <tr><td><strong>生理與醫學</strong></td><td>蟾蜍視覺、青蛙眼睛、帕金森、痛經、視錯覺</td><td>實驗室技術、統計、倫理審查</td><td>設備門檻高；受試者同意與隱私</td></tr>
+        <tr><td><strong>應用與工程</strong></td><td>臭味分解菌、微生物燃料電池、瓜科擬態</td><td>系統設計、效能比較、工程思維</td><td>變因太多；效果不穩定</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>題目的命名也有一套公式，看久了你會發現它們都是「<b>對象 ＋ 現象 ＋ 變因／功能 ＋ 之研究</b>」。例如「盾蝸牛｜殼毛｜功能｜研究」、「蛛網｜水珠分布｜與功能｜之研究」。這個公式不是八股，它強迫你在標題裡就交代「研究什麼」與「看什麼」——標題寫不出來，通常代表題目還沒想清楚。</p>
+
+  <div class="box tip">
+    <span class="t">小練習：把觀察變成題目</span>
+    <p>以下三個觀察，各自可以長出什麼題目？先自己寫，再展開參考答案。</p>
+    <details><summary>1. 早上七點，蜘蛛網上只有某些位置有水珠。</summary>
+      <p>可能題目：「蛛網水珠分布與網絲結構之關係」、「水珠對蛛網彈性與獵物偵測的影響」。關鍵是把「某些位置」變成可測量的位置分類（節點／絲段／半徑），再比較有水與無水的差異。</p>
+    </details>
+    <details><summary>2. 廁所尿垢處的味道特別重，但清潔後兩天又回來。</summary>
+      <p>可能題目：「尿液臭味分解菌之分離與效力比較」、「不同清潔方式對尿垢菌相的影響」。關鍵是設定「臭味」的操作型定義（氨濃度、菌落數、感官評分）與對照組。</p>
+    </details>
+    <details><summary>3. 阿嬤菜園裡，同一種菜的葉子排列角度不太一樣。</summary>
+      <p>可能題目：「葉序角度與受光量的關係」、「不同光照條件下葉序的可塑性」。關鍵是選定測量方法（俯拍角度分析）與控制變因（品種、株齡、方位）。</p>
+    </details>
+  </div>
+
+  <h3 id="p2-8">2.8 實驗記錄：日誌是比賽的門票</h3>
+  <p>簡報的規定是：於研究期間必須定期書寫研究日誌、與老師討論研究內容、定期整理研究報告，於每學期末進行成果報告與繳交研究報告。這麼做的目的有兩個：讓老師可以知道學生在專題課程之外，對於專題實驗的進度與投入程度；它也是成績考核的重要依據。</p>
+
+  <p>但日誌真正的價值不在打分數。簡報特別用一頁說明「2018 國際科展特別要求實驗日誌」，裡面的規定值得逐條記住：</p>
+  <ul>
+    <li><b>裝訂方式：</b>紀錄本須是騎馬釘或線裝裝訂成冊的筆記本；內頁需有連續頁碼，記錄過程中不可撕頁。</li>
+    <li><b>書寫方式：</b>需手寫，詳實記錄實驗設計、實驗步驟、實驗的計算方法、過程中遭遇的困難、解決困難的方法及實驗結果。</li>
+    <li><b>時間順序：</b>依實驗操作時間順序詳實記錄日期。</li>
+    <li><b>審查地位：</b>科學展覽會要求參賽者出示實驗紀錄本，列為規格審查項目。（簡報也註明：考量實際情形，裝訂方式後來放寬，不以騎馬釘或線裝為限。）</li>
+  </ul>
+
+  <p>換句話說，日誌要能回答「你什麼時候做了什麼、遇到什麼問題、怎麼解決」。它不是給老師看的週記，而是<b>你這個研究的行車紀錄器</b>：三個月後要寫報告時，你會感謝當時的自己。</p>
+
+  <div class="box tip">
+    <span class="t">每天十分鐘的日誌公式</span>
+    <p><b>日期／時間／地點</b> → <b>今天的目的（一句話）</b> → <b>材料與條件（數量、溫度、處理）</b> → <b>做了什麼（步驟）</b> → <b>觀察到什麼（含異常）</b> → <b>數據（表格或草圖）</b> → <b>下一步／待解決</b>。七個欄位，十分鐘可以寫完，但三個月後它會救你一次。</p>
+  </div>
+
+  <p>簡報 p.53–p.57 連續五頁是學生日誌的實拍：有手繪圖表、有修正塗改、有貼上照片再註記。這些「不完美」的痕跡反而是可信度——它證明數據是當場產生的，不是事後補出來的。</p>
+
+  <!--G:51-57:實驗日誌與紀錄-->
+
+  <h3 id="p2-9">2.9 尊重生命：這門課和理化專題最大的不同</h3>
+  <p>簡報寫得很直白：會來選修生物專題的學生是對「生物」有感情才會選擇從事生物學研究，我們會以此態度來篩選學生進入生專。我們非常重視學生的「生命教育」，對於「生命」態度，進行實驗過程中，要求學生要尊重生命、感恩為實驗犧牲之生命。</p>
+
+  <p>接著是具體的底線：若有動物死亡必須妥善處理其後續事宜與埋葬，不可讓死亡的生物受到不尊重的對待。簡報也說明理由：這是生物專題研究不同於數學、理化、地科等研究的差別，其他科學研究通常是研究沒有生命的主題，但生物研究是研究有生命的生物；這些生物如果在研究過程之中不正常的死亡，例如沒有照顧、餵食或虐待等，我們會嚴肅教導學生，讓他們知道這行為是不對，不是一個生物科學家應有的研究態度。</p>
+
+  <p>簡報用一頁放了一張「迷蝶香—麗山高中校園蝴蝶導覽」的作品，作者在致謝裡寫著「感謝……以及為實驗付出生命的 44 隻小鼠」。這一句話比任何規定都有力量：<b>數據的背後是生命</b>。同一份簡報還記錄了生專的傳統——中元普渡時，生專學生必須回來拜拜。這不是迷信，而是一種把「感謝」變成儀式的方式。</p>
+
+  <div class="box key">
+    <span class="t">國際通用的 3R 原則（一般科學倫理，非本校規定）</span>
+    <p><b>Replacement 替代</b>：能用細胞、模式生物或電腦模擬，就不使用活體動物。<b>Reduction 減量</b>：用最少的個體得到足夠的統計效力。<b>Refinement 精緻化</b>：改進飼養、麻醉與實驗流程，減少痛苦。這三項是國際實驗動物科學的共同標準，也是你在寫計畫書「材料與方法」時可以主動交代的內容。</p>
+  </div>
+
+  <!--G:58-62:尊重生命與生命教育-->
+
+  <h3 id="p2-10">2.10 成果發表：完成一個段落，就要對外說話</h3>
+  <p>簡報規定：每一個研究小組在完成一個研究段落前後，必須報名參加科學展覽、研究獎助計畫或其他型式的比賽與發表研究論文。參加競賽與成果發表列入學期成績重要的考核依據，這成果發表也是這實作型課程不同於其他知識性課程的差別。</p>
+
+  <p>注意「前後」兩個字：不是等到完美才報名，而是<b>在一個段落完成時就報名</b>。科展、小論文、獎助計畫的時程是固定的，你只能配合它，不能讓它配合你。簡報後面用十五頁展示歷屆的參賽現場：校內科展、北市科展、全國科展、台灣國際科展，以及北京、日本靜岡 SKYSEF、日本筑波 Science Edge、新加坡 Global Link、亞太 APCYS 等國際競賽。</p>
+
+  <p>這些照片有一個共同點：<b>每一組都站在自己的海報前面，用嘴巴講給別人聽。</b>這就是「成果發表」四個字的真實長相——不是把報告交出去，而是能夠在被追問時，仍然說得清楚。</p>
+
+  <p>簡報 p.78 另有一張「科學競賽與特選推甄成果」的表，列出歷屆學生透過專題成果進入大學校系的紀錄。它想傳達的訊息很直接：專題的成果不只用來比賽，也會成為升學備審資料的一部分——但前提是，你真的做過、也真的說得出來。</p>
+
+  <!--G:63-78:成果發表與國內外科展-->
+
+  <h3 id="p2-11">2.11 權利義務：師徒制的期待與界線</h3>
+  <p>簡報把師生關係定義為「師徒制」：專題研究課程與一般正課課程不同，師生關係類似「師徒制」，學生（徒弟）選定一位指導老師（師傅）後，必須聽從與遵守老師「老闆」的指導與指示，不得無故推託或不聽從指導。老師將會統籌規劃與指導學生一年半所有的專題研究、課業學習、人際關係、時間規劃等相關事務，並解決遭遇的各種問題，以助於在研究與課業間取得雙贏局面。</p>
+
+  <p>這段話有兩個方向，常被學生只讀一半。對學生來說，<b>「聽從指導」的前提是「主動回報」</b>——老師無法指導一件他不知道進度的事。對老師來說，<b>統籌的責任包含保護學生</b>：不讓你把時間全部押在一個做不完的題目上，也不讓你在比賽時被掛錯名、說錯話。</p>
+
+  <p>「老闆」這個詞加了引號，意思是「像職場一樣有責任關係」，不是「上對下的服從」。你可以、也應該提出不同的判斷；但要用資料和理由說服，而不是消失或推託。</p>
+
+  <div class="box warn">
+    <span class="t">最容易失分的三種「態度問題」</span>
+    <ul>
+      <li><b>失聯。</b>不做實驗也不回報，等到要交報告才出現。這在師徒制裡比做錯實驗更嚴重。</li>
+      <li><b>推託。</b>「教授沒回我」「儀器借不到」「隊友沒做」——這些都是問題，但需要你提出解決方案，而不是陳述困難。</li>
+      <li><b>搶功或消失。</b>報告時只講自己的部分，或整組只剩一個人上台。發表是團體成績，上台名單要事先說清楚。</li>
+    </ul>
+  </div>
+
+  </section>
+
+<!-- ============ 3 ============ -->
+<section class="part page" id="p3" data-tab="評量">
+  <div class="part-head">
+    <span class="part-no">PART 3 ・ p.80–p.82</span>
+    <h2>學習評量與成果：成績是累積的，不是補救的<span class="en">ASSESSMENT</span></h2>
+  </div>
+
+  <h3 id="p3-1">3.1 多元評量：個人成績與小組成績並行</h3>
+  <p>簡報寫著：每位學生有個人評量與小組評量兩種成績，所注重的是個人用心態度或團隊合作表現。評量分五個面向：</p>
+  <ul>
+    <li><b>學習狀況：</b>出缺席狀況、聽講態度與問答等。</li>
+    <li><b>實驗態度：</b>整學期之研究精神、程度與態度等。</li>
+    <li><b>作業考試：</b>作業書寫繳交與期末課程考試分數。</li>
+    <li><b>課程報告：</b>書面報告與上台發表的品質與數量。</li>
+    <li><b>競賽發表：</b>報名參與校內、外科學競賽的成績。</li>
+  </ul>
+  <p>簡報沒有公布各項權重，實際比例以課堂說明為準。但從這五項可以看出一個訊息：<b>「有做事」比「很聰明」容易拿分。</b>出缺席、作業、報告、報名——這些都是可以自己控制的。</p>
+
+  <h3 id="p3-2">3.2 科學競賽歷程：一年半的行事曆</h3>
+  <p>簡報用一頁把三年的比賽時程排出來，這是學生最需要貼在牆上的一張表：</p>
+  <div class="timeline">
+    <div class="tl-item"><span class="when">高一下・3 月</span><h4>中學生獎助計畫初賽、科教館計畫、小論文比賽</h4><p>此時實驗通常剛起步，靠的是計畫書與前驅實驗。</p></div>
+    <div class="tl-item"><span class="when">高一下・5 月</span><h4>旺宏科學獎初賽</h4><p>需要較完整的研究構想與初步資料。</p></div>
+    <div class="tl-item"><span class="when">高二上・9 月</span><h4>中學生獎助計畫複賽、科教館計畫成果</h4><p>暑假的數據開始派上用場。</p></div>
+    <div class="tl-item"><span class="when">高二上・11 月</span><h4>台灣國際科展報名初審、小論文比賽</h4><p>國際科展的門檻最高，通常要有明確的新發現。</p></div>
+    <div class="tl-item"><span class="when">高二下・2 月</span><h4>台灣國際科展展覽評審</h4><p>也是全校科展見習的月份。</p></div>
+    <div class="tl-item"><span class="when">高二下・3 月</span><h4>校內科展比賽、小論文比賽</h4><p>全校公開展覽，等於北市科展的前哨戰。</p></div>
+    <div class="tl-item"><span class="when">高二下・4 月</span><h4>臺北市科展比賽</h4><p>校內優勝者代表學校參賽。</p></div>
+    <div class="tl-item"><span class="when">高二下・5 月</span><h4>旺宏科學獎決賽</h4><p>需要完整報告與現場問答。</p></div>
+    <div class="tl-item"><span class="when">高二下・7 月</span><h4>全國科展比賽</h4><p>一年半研究成果的最終驗收。</p></div>
+  </div>
+
+  <h3 id="p3-3">3.3 學習成果檢核：每一段都有「要交的東西」</h3>
+  <p>簡報的檢核表把一年半切成七個節點，每個節點都有對應產出。這份表也是 PART 6 檢核清單的骨幹：</p>
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 4">學習成果檢核（依簡報 p.82）</caption>
+      <thead><tr><th>時間</th><th>要完成的產出</th></tr></thead>
+      <tbody>
+        <tr><td><strong>高一上期</strong></td><td>文獻收集與研讀（摘要整理）、研究規劃表（心智圖）</td></tr>
+        <tr><td><strong>高一寒假</strong></td><td>研究計畫書</td></tr>
+        <tr><td><strong>高一下期</strong></td><td>研究計畫報名、研究計畫簡報</td></tr>
+        <tr><td><strong>高二暑假</strong></td><td>實驗進度報告、實驗日誌撰寫</td></tr>
+        <tr><td><strong>高二上期</strong></td><td>研究進度簡報、研究成果簡報</td></tr>
+        <tr><td><strong>高二下期</strong></td><td>校內科展海報、（專題成果報告）</td></tr>
+        <tr><td><strong>進階專題</strong></td><td>專題研究歷程（微電影）、專題成果專刊（作品集）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!--G:80-82:評量、競賽歷程、成果檢核-->
+</section>
+
+<!-- ============ 4 ============ -->
+<section class="part page" id="p4" data-tab="教學歷程">
+  <div class="part-head">
+    <span class="part-no">PART 4 ・ p.83–p.249</span>
+    <h2>教學歷程與成果：這門課平常長什麼樣<span class="en">HOW THE COURSE RUNS</span></h2>
+  </div>
+
+  <p>簡報從 p.83 開始，用一百六十多頁記錄課程的日常：上課、討論、參訪、採集、營隊、報告、比賽、結業。這一部分的照片量最大，也是家長與學弟妹最想看的部分——因為它回答了「這門課到底在做什麼」。</p>
+
+  <p>簡報把教學歷程分成四個區塊：<b>課程教學</b>、<b>師生研討</b>、<b>專題研究</b>、<b>報告發表</b>，最後是<b>科展比賽</b>。底下依序展開。</p>
+
+  
+  <h3 id="p4-1">4.1 課程教學：把研究方法教一次</h3>
+  <p>課程教學涵蓋科學研究方法、文獻資料的檢索、實驗設計、數據分析、圖表製作與軟體操作。簡報 p.85 的照片標題是「科學研究方法教學」，黑板上寫著「文獻資料的檢索」；這說明這門課不是「放你自己去做」，而是先把工具交給你。</p>
+
+  <p>高一下與高二上的期中考會考這些內容：考試範圍是專題研究的教學內容，題型全部是教科書上的問答或申論題型，考題會融入科展參觀的學習主題問題，評量學生「科學研究」的知識層面。考試採 Open Book 方式，可以邊閱讀邊作答。</p>
+
+  <div class="box key">
+    <span class="t">Open Book 的真正意思</span>
+    <p>可以翻書，代表「記不住」不是藉口，也代表題目不會問定義。它會問：「這個實驗少了對照組，你要怎麼補？」「這張圖的座標軸有什麼問題？」——<b>考的是判斷，不是記憶</b>。準備方式是平時就把講義上的例子想過一遍，而不是考前抄小抄。</p>
+  </div>
+
+  <p>簡報用了四頁（p.88–p.91）拍下考試現場：高一專題課堂考試、高二專題課堂考試、學生低頭翻資料作答。這些照片想說的是：這門課的考試長得跟一般科目不一樣，它更像一次「限時的研究討論」。</p>
+
+  <!--G:83-92:課程教學與課堂考試-->
+
+  <h3 id="p4-2">4.2 師生研討：這門課的心臟</h3>
+  <p>簡報寫著：在每週三節專題課程安排，一至二節課會由教師按照教學規劃進行「課程教學」，剩下的時間會安排「師生研討」。老師分別與各組學生討論實驗研究，而學生各組之間由於是跨班組合選修專題，也會利用這個時間聚在課堂上一起討論實驗規劃、器材準備、實驗進行或報告準備等事務。</p>
+
+  <p>「跨班組合」是關鍵。你的組員可能來自不同班級，平常不會一起上課，所以這一節課是你們唯一固定的共同時間。它也解釋了為什麼很多題目是在白板前被推翻又重建的——因為那是少數「大家都在、可以立刻爭論」的時刻。</p>
+
+  <p>簡報 p.94–p.102 用九宮格與多張照片記錄了研討的九種樣貌：討論實驗研究、討論研究報告、互相討論文獻、討論實驗、腦力激盪、獨自發想、架構圖發想、分組製作報告。注意其中一格是「學生獨自發想研究」——討論之外，安靜思考同樣被安排在課程裡。</p>
+
+  <!--G:93-102:師生研討-->
+
+  <h3 id="p4-3">4.3 專題研究：走出去，也蹲下來</h3>
+  <p>簡報把「專題研究」的活動分成七類：主題演講、經驗分享、校外參訪、科展見習、野外採集、營隊活動、實驗研究。這七類不是課外活動，而是課程設計的一部分——它們各自補足一種學生最缺的東西。</p>
+
+  <h4>4.3.1 主題演講：讓大師告訴你科展怎麼看</h4>
+  <p>簡報寫著：專題研究課程中最重要的是學生在一年半期間進行一項主題式的科學研究，此研究主題發想與設定需要透過許多的課程或活動設計，才有辦法讓學生找到適合自己有興趣的研究。學校會在專題課程的一開始階段邀請幾位重量級的科展評審或是主辦人來學校演講，讓專題的學生可以藉由大師演講的內容瞭解科展是如何進行，怎麼樣找到一個有創意、夠深度且能進行的主題來從事研究。</p>
+  <p>簡報放的是「台灣科展推手—林榮耀院士」到校演講的照片。大師演講的價值不在「知識」，而在讓你看到評審怎麼看一件作品。</p>
+
+  <!--G:103-105:主題演講-->
+
+  <h4>4.3.2 經驗分享：學長姐講的，跟老師講的不一樣</h4>
+  <p>簡報寫著：在課程之中，會邀請一些畢業的專題研究學生回來母校，跟學弟妹分享專題研究的實際經驗，透過學長姐最真實的體會，解決學弟妹在專題課程之中會遭遇的問題，提早做些預防與準備。</p>
+  <p>簡報 p.107–p.111 連續五頁都是「分享專題研究歷程」。他們會告訴你哪些事情其實不重要、哪些細節評審真的會問——這是簡報與課本不會寫的資訊。</p>
+
+  <!--G:106-111:經驗分享-->
+
+  <h4>4.3.3 校外參訪：看見真正的研究室</h4>
+  <p>簡報寫著：在段考後的專題課程安排一些校外教學。利用一些大學、研究機構開放實驗室參觀的機會，帶領修課的學生進行見習活動，以增加他們專題實驗的視野與廣度，也會藉由這個參訪與校外教授洽談實驗合作事宜，推薦學生去研究機構進行專題實驗。</p>
+  <p>簡報記錄的參訪點包括：中研院開放院區、動植物園自然生態觀察、台灣大學博物館群、大學實驗室見習、成功高中昆蟲館、海洋研究船登船、國防醫學大學。每一個點都對應一種「學校沒有的東西」：中研院是研究規模、昆蟲館是分類鑑定、海洋船是儀器與場域、國防醫是無菌與細胞操作。</p>
+
+  <!--G:112-122:校外參訪-->
+
+  <h4>4.3.4 科展見習：先當觀眾，再當選手</h4>
+  <p>簡報寫著：2 月國際科展、5 月北市科展，都是公開發表活動，科展見習活動排入教學進度中，帶領學生參觀科展活動，進行三件事——分析與比較這些作品的研究內容；看得獎作品與其他作品的優勝之處；講解科展海報有系統、完整、清楚的製作。讓學生瞭解將來要參加科展比賽會有什麼樣的過程與該準備之處。</p>
+  <p>這一段的教學設計很聰明：在你還是觀眾的時候，先用「評審的眼光」看別人的作品。等到你要比賽時，你已經知道什麼樣的海報會讓人停下來、什麼樣的口頭說明會讓人追問。</p>
+
+  <!--G:123-133:科展見習-->
+
+  <h4>4.3.5 野外採集：從觀察裡找題目</h4>
+  <p>簡報寫著：高中生物實驗室無法如各大學、研究機構及單位有很多的研究經費、設備與資源。學生研究主題的設定很多會從自然界的生物去做研究，也就是所謂的生態學研究。安排段考後時段帶專題學生進行生態觀察。野外觀察活動，學生能學習科學研究技能中的「觀察能力」，找尋可以進行研究的「靈感」或「主題」，進行更深入的專題研究。</p>
+  <p>簡報記錄的觀察點幾乎都在學校附近：校園、金面山、碧湖、大湖公園、白石湖、象山、富陽自然公園、芝山岩、關渡賞鳥步道、動物園。這份名單本身就是一個教學主張——<b>不用跑到很遠，校園周邊就有做不完的題目</b>。</p>
+
+  <!--G:134-149:野外採集與生態觀察-->
+
+  <h4>4.3.6 營隊活動：把時間拉長，把距離拉遠</h4>
+  <p>簡報寫著：專題研究課程受限於課程時間、交通往返等問題，生態觀察活動無法深入教學或到較遠的地點去參訪。因此申請教學課程計畫經費補助，如高瞻計畫、優質化計畫、領先計畫等，辦理兩天一夜、營隊活動式的生態教學活動，至較遠的國家公園、研究機構等參訪。讓學生增廣見聞，有較寬裕的時間設計多樣性的教學課程，培養學生更多科學研究技能。</p>
+  <p>簡報記錄的營隊地點包括：棲蘭山區、北海岸藻礁、金山阿里磅農場、陽明山八煙溫泉、中研院宜蘭臨海工作站、宜蘭太平山、觀音山、馬崗潮間帶、麟鼻山。兩天一夜的行程讓你第一次體驗「整天都在觀察」的節奏——那和一堂課的生態觀察完全不同。</p>
+
+  <!--G:150-160:營隊活動-->
+
+  <h3 id="p44">4.4 報告發表：七次站上台的機會</h3>
+  <p>簡報用一句話定調：「四.報告發表」，然後列出六個時間點。這六次加上全校大成發，就是一年半裡你會站上台的七次機會。每一次的觀眾、目的與評分重點都不一樣。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 5">報告發表的時間與重點（依簡報 p.161）</caption>
+      <thead><tr><th>次序</th><th>時間</th><th>形式</th><th>評分重點</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 研究計畫報告</strong></td><td>高一下學期末</td><td>口頭＋簡報</td><td>問題意識、文獻缺口、方法可行性、時程</td></tr>
+        <tr><td><strong>2 研究進度報告</strong></td><td>高二上學期初</td><td>口頭＋簡報</td><td>已完成的數據、遭遇的困難、解決之道</td></tr>
+        <tr><td><strong>3 研究成果發表</strong></td><td>高二上學期末</td><td>口頭＋簡報</td><td>初步結論是否被數據支持、圖表是否清楚</td></tr>
+        <tr><td><strong>4 校內科展比賽</strong></td><td>高二下學期初</td><td>海報＋口試</td><td>完整度、海報設計、現場問答</td></tr>
+        <tr><td><strong>5 資優成果發表</strong></td><td>高二下學期中</td><td>對外發表</td><td>表達能力、研究價值、跨校交流</td></tr>
+        <tr><td><strong>6 研究歷程發表</strong></td><td>高二下學期末</td><td>微電影＋成果專刊</td><td>歷程敘事、團隊合作、反思</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+  <h4>4.4.1 研究計畫報告（高一下學期末）</h4>
+  <p>這是第一次正式上台，也是「還沒做完就被問」的練習。簡報的照片裡，學生用簡報講研究架構，台下同學會給回饋與建議（p.165–p.167「各組意見交流」、「同學互相回饋建議」）。題目還沒做完，被問倒也不丟臉——這正是它的設計目的：讓問題在還能改的時候出現。</p>
+  <p>資優班的書報討論則多了一層：英文報告（p.168）與英文參考文獻整理報告（p.170）。讀原文、講原文，是進入國際科展的前置訓練。</p>
+
+  <!--G:162-170:研究計畫報告-->
+
+  <h4>4.4.2 研究進度報告（高二上學期初）</h4>
+  <p>簡報用四頁說明進度報告要講什麼：報告專題實驗數據與結果、報告專題實驗初步結論、報告實驗目前遭遇的困難與解決之道。注意最後一項——<b>「困難與解決之道」是評分重點，不是附註</b>。老師與同學要聽的是你怎麼判斷問題、怎麼調整，而不是「一切順利」。</p>
+
+  <!--G:171-176:研究進度報告-->
+
+  <h4>4.4.3 研究成果發表（高二上學期末）</h4>
+  <p>這是第一次把「初步結論」講完整。簡報 p.179 有一句很重要的圖說：「小組組員合照→高三升學特選推甄備審資料」。意思是，這張合照與這場發表，之後會成為你的備審素材——所以服裝、態度、簡報檔案都要留好。</p>
+  <p>發表現場不只導師，還有其他生物老師共同指導（p.183），老師們會分別與各組做深入探討（p.184）。這是少數可以一次得到多位老師意見的場合，建議事先準備好「我最想被問的三個問題」。</p>
+
+  <!--G:177-184:研究成果發表-->
+
+  <h4>4.4.4 校內科展比賽（高二下學期初）</h4>
+  <p>校內科展是整條產線的「總彩排」，也是最重要的公開展示。簡報記錄了多屆的演變：第三屆、第四屆、第七屆（p.186）、第六屆（p.187–188）、第九屆（p.189）、103 年第十三屆（p.193）、105 年第十五屆（p.200）、106 年第十六屆（p.201）、108 年第十八屆（p.202）、109 年第十九屆生物科與應用科學（p.206、p.208）、111 年第二十一屆生物科（p.209）。</p>
+  <p>場地與形式也愈來愈正式：從教室走廊的海報，到班週會辦理公開展覽（p.210）、體育館辦理公開展覽（p.211）、週五自主學習時間辦理（p.212）。每組學生在海報前報告分享（p.213），大學教授也會蒞臨參觀（p.216），而且「與校外比賽一樣，穿著正式服裝進行公開展覽」（p.218）。比賽後，各組海報會展示在生物實驗室外（p.219）。</p>
+  <p>簡報也記錄了賽前的準備：發表前的準備與練習（p.194）、學長回校幫忙聆聽報告與指導（p.195）、評審老師針對專題研究提出問題（p.191）、國際科展比賽獲獎組擔任示範組（p.190、p.203）。這些安排讓校內科展不只是「打分數」，而是一次完整的比賽模擬。</p>
+
+  <!--G:185-199:校內科展（早期屆次）-->
+  <!--G:200-219:校內科展（公開展覽與評審）-->
+
+  <h4>4.4.5 資優成果發表（高二下學期中）</h4>
+  <p>資優班的成果發表有兩個特色：一是對外校發表（p.223），二是與校內科展海報展示並行（p.224）。簡報 p.226 是第 19 屆資優班專題研究成果發表的頁面，附有 QR 碼連結。對外發表的訓練目標很明確：<b>用三句話讓不是同領域的人聽懂你的研究。</b></p>
+
+  <!--G:220-226:資優成果發表-->
+
+  <h4>4.4.6 高二專題研究大成發（全校性）</h4>
+  <p>簡報寫著：「各領域專題研究成果 全校性大成發」。生物專題會推派一組表達能力最強的學生，代表科別上台（p.229）。這是全課程最大的舞台，也是「表達能力」被當成研究成果一部分的最好證明——同樣的數據，講得清楚的那一組會被記住。</p>
+
+  <!--G:227-230:全校大成發-->
+
+  <h4>4.4.7 研究歷程發表（高二下學期末）</h4>
+  <p>簡報的標題是「研究歷程影片發表」，內容包括影片欣賞與解說（p.233）、生專實驗歷程影片（p.234）。拍片不是為了好看，而是逼你把一年半的轉折說成一個故事：一開始想做什麼、中間卡在哪、怎麼改、最後得到什麼。</p>
+  <p>課程結束後有期末聚餐（p.235–p.237）。這不是慶功，而是這一屆共同經歷的收尾——很多年後你會記得的是那個晚上，而不是某一張圖。</p>
+
+  <!--G:231-239:研究歷程與期末-->
+
+  <h4>4.4.8 專題研究成果報告書</h4>
+  <p>簡報 p.240–p.243 是成果報告書的實拍：封面、目錄、圖表、參考文獻。這是整條產線的最終文件，也是升學備審資料的核心。它的價值在於<b>完整</b>：從問題、文獻、方法、結果到討論，每一段都能被獨立閱讀。</p>
+
+  <!--G:240-243:成果報告書-->
+
+  <h4>4.4.9 結業與師生情誼</h4>
+  <p>簡報最後幾頁很溫暖：完成所有課程報告後，贈送生專畢業禮物（p.244）；學生致贈老師感謝信與禮物（p.246）；課程結束成員大合照，「結業了!!」（p.247）；畢業後找老師聚餐（p.248）；遠從美國回來探視老師，師生情誼長存（p.249）。</p>
+  <p>把這些放在「報告發表」的最後，其實很有道理：這門課的成果不只是報告與獎狀，還有一群人一起完成一件事的關係。</p>
+
+  <!--G:244-249:結業與師生情誼-->
+</section>
+
+<!-- ============ 5 ============ -->
+<section class="part page" id="p5" data-tab="資源">
+  <div class="part-head">
+    <span class="part-no">PART 5 ・ p.250–p.252</span>
+    <h2>雲端資源與結語：課程結束之後<span class="en">RESOURCES &amp; CLOSING</span></h2>
+  </div>
+
+  <h3 id="p5-1">5.1 課程的雲端資源</h3>
+  <p>簡報最後把課程使用的三個平台列出來，開學時會公布連結與代碼：</p>
+  <ul>
+    <li><b>Google Classroom：</b>課程代碼與教材公告（代碼由授課教師於課堂提供）。</li>
+    <li><b>Google 相簿：</b>專題研究課程班級群組、專題研究實驗小組群組（活動照片與紀錄）。</li>
+    <li><b>LINE 群組：</b>專題研究課程班級群組、專題研究實驗小組群組（臨時通知與討論）。</li>
+  </ul>
+  <p>建議在開學第一週就把三個管道都加入，並且養成「重要事項回到 Classroom 確認」的習慣——群組訊息會被洗掉，公告不會。</p>
+
+  <h3 id="p5-2">5.2 專題研究新聞報導</h3>
+  <p>簡報 p.251 收錄了課程的新聞報導。這些報導的意義不在宣傳，而在證明一件事：學生的研究真的被外界看見。對還在猶豫「做這個有什麼用」的學弟妹來說，這比任何說明都有說服力。</p>
+
+  <h3 id="p5-3">5.3 結語：Love biology</h3>
+  <div class="quote">
+    Love biology.　Love yourself.　Love nature life.<br>
+    探尋繽紛美妙的生物，編織幸福圓滿的生命。
+    <span class="who">課程簡報的最後一頁（p.252）</span>
+  </div>
+  <p>三句話，正好對應這門課的三個層次：對生物的愛（好奇）、對自己的愛（負責與成長）、對自然的愛（倫理）。如果你只記得這份文件的一句話，希望是這一句。</p>
+
+  <!--G:250-252:雲端資源、新聞、結語-->
+</section>
+
+<!-- ============ 6 ============ -->
+<section class="part page" id="p6" data-tab="學習手冊">
+  <div class="part-head">
+    <span class="part-no">PART 6</span>
+    <h2>完整學習手冊：檢核表、測驗、名詞與 Q&amp;A<span class="en">CHECKLIST, SELF-TEST, GLOSSARY</span></h2>
+  </div>
+
+  <p>這一部是把前面所有規定濃縮成「可以直接用」的四份工具。建議列印 6.1 與 6.2，其餘留在手機裡隨時查。</p>
+
+  <h3 id="p6-1">6.1 一年半完整檢核表</h3>
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 6">依簡報 p.7、p.82 整理，逐項打勾</caption>
+      <thead><tr><th>階段</th><th>要完成的事</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>高一上</strong></td>
+          <td><ul class="check">
+            <li>選定 2–3 個候選題目，並與老師討論</li>
+            <li>完成 20 篇文獻收集與研讀（含摘要整理）</li>
+            <li>完成研究規劃表（心智圖）</li>
+            <li>繳交研究構想書</li>
+            <li>參加科展海報參觀、請教學長姐</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td><strong>高一寒假</strong></td>
+          <td><ul class="check">
+            <li>完成研究計畫書（含變因表、時程、經費）</li>
+            <li>與校外教授確認合作方式與設備</li>
+            <li>確認競賽報名文件與截止日</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td><strong>高一下</strong></td>
+          <td><ul class="check">
+            <li>完成研究計畫報名（中學生獎助、科教館、旺宏、小論文）</li>
+            <li>完成計畫簡報並上台報告</li>
+            <li>完成前驅實驗，確認方法可行</li>
+            <li>建立實驗日誌，開始連續記錄</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td><strong>高二暑假</strong></td>
+          <td><ul class="check">
+            <li>完成實驗進度報告</li>
+            <li>實驗日誌連續記錄（含日期、步驟、數據、問題）</li>
+            <li>掌握七月前兩週、八月後兩週的加強時段</li>
+            <li>整理第一批數據，開始做圖</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td><strong>高二上</strong></td>
+          <td><ul class="check">
+            <li>完成數據整理與統計分析</li>
+            <li>完成圖表製作（每張圖都有軸標、單位、圖說）</li>
+            <li>完成研究進度簡報</li>
+            <li>完成研究成果簡報</li>
+            <li>確認國際科展與小論文報名</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td><strong>高二下</strong></td>
+          <td><ul class="check">
+            <li>完成校內科展海報與現場解說</li>
+            <li>完成專題成果報告書</li>
+            <li>完成研究歷程影片（進階專題）</li>
+            <li>完成成果專刊作品集（進階專題）</li>
+            <li>整理備審資料（照片、簡報、海報電子檔）</li>
+          </ul></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="p6-2">6.2 二十題自我測驗</h3>
+  <p>先自己回答，再展開答案。能答對 16 題以上，代表你已經掌握這門課的運作邏輯。</p>
+  <ol>
+    <li>課程目標可以拆成哪四種能力？
+      <details><summary>看答案</summary><p>看見問題（體察環境、發現問題）、找到方法（蒐集分析、設計實驗、操作驗證）、說出結論（歸納演繹、撰寫報告）、留下習慣（終身學習、研究發展）。</p></details>
+    </li>
+    <li>三個階段的名稱與定位分別是什麼？
+      <details><summary>看答案</summary><p>專題初探為基礎課程（科學方法、資料檢索、觀察提問）；專題研究為核心課程（實驗設計、數據分析、統計、圖表、軟體、口頭與書面報告）；專題進階為進階課程（論文寫作、發表指導、成果影片、科展指導）。</p></details>
+    </li>
+    <li>這門課的學分結構是什麼？
+      <details><summary>看答案</summary><p>校訂必修 6 學分（2+3+1）、多元選修 4 學分（專題研究）、多元選修 2 學分（專題進階）。</p></details>
+    </li>
+    <li>課程規劃表的六個時段是哪六個？
+      <details><summary>看答案</summary><p>高一上、高一下、高二暑假、高二上、高二寒假、高二下（選課）。</p></details>
+    </li>
+    <li>高一上結束前，最重要的兩項產出是什麼？
+      <details><summary>看答案</summary><p>研究構想書，以及至少 20 篇文獻的收集與整理（含摘要與文獻探討整理報告）。</p></details>
+    </li>
+    <li>研究小組的人數上限？報名科展前要注意什麼？
+      <details><summary>看答案</summary><p>1 至 3 人。報名科學展覽必須事先規劃人員，因為科展對作者人數與身分有規定。</p></details>
+    </li>
+    <li>好題目的四個條件是什麼？
+      <details><summary>看答案</summary><p>可檢驗、可測量、有對照、做得完。</p></details>
+    </li>
+    <li>20 篇文獻的兩個用途？
+      <details><summary>看答案</summary><p>作為高一專題初探的學期成績評量依據，也作為撰寫研究報告的參考文獻。</p></details>
+    </li>
+    <li>找教授前應該準備哪三件事？
+      <details><summary>看答案</summary><p>讀過對方的研究、說得出自己能做什麼、準備一頁可回覆的資料（含聯絡方式）。</p></details>
+    </li>
+    <li>研究計畫書什麼時候寫？寫完要跟誰確認？
+      <details><summary>看答案</summary><p>寒假期間撰寫；寫完需與指導老師討論，確定實際可執行程度。</p></details>
+    </li>
+    <li>「實驗加強」安排在什麼時候？
+      <details><summary>看答案</summary><p>暑假七月前兩週、八月後兩週。</p></details>
+    </li>
+    <li>國際科展對實驗日誌的三大要求是什麼？
+      <details><summary>看答案</summary><p>裝訂成冊且有連續頁碼、不可撕頁；手寫詳實記錄實驗設計、步驟、計算、困難與結果；依操作時間順序記錄日期。</p></details>
+    </li>
+    <li>實驗動物死亡時，課程要求怎麼處理？
+      <details><summary>看答案</summary><p>必須妥善處理後續事宜與埋葬，不可讓死亡的生物受到不尊重的對待；不得因未照顧、未餵食或虐待導致不正常死亡。</p></details>
+    </li>
+    <li>中元普渡在課程裡的意義是什麼？
+      <details><summary>看答案</summary><p>生專的傳統，學生會回來參與祭拜；它是一種把「感謝實驗動物付出」變成儀式的方式，屬於生命教育的一部分。</p></details>
+    </li>
+    <li>成果發表的規定是「完成一個段落前後」就要報名，為什麼？
+      <details><summary>看答案</summary><p>因為競賽與獎助計畫的時程固定，報名時通常只有計畫書或初步數據；若等完美才報，會錯過所有截止日。</p></details>
+    </li>
+    <li>師徒制中，老師統籌哪些事？
+      <details><summary>看答案</summary><p>統籌規劃與指導一年半的專題研究、課業學習、人際關係、時間規劃等相關事務，並協助解決遭遇的各種問題。</p></details>
+    </li>
+    <li>評量的五個面向？
+      <details><summary>看答案</summary><p>學習狀況、實驗態度、作業考試、課程報告、競賽發表；另有個人評量與小組評量兩種成績。</p></details>
+    </li>
+    <li>高一下三月要報名哪些競賽？
+      <details><summary>看答案</summary><p>中學生獎助計畫初賽、科教館專題計畫、小論文比賽；五月另有旺宏科學獎初賽。</p></details>
+    </li>
+    <li>校內科展曾在哪些場地公開展覽？
+      <details><summary>看答案</summary><p>班週會、體育館、週五自主學習時間；比賽後海報展示在生物實驗室外。</p></details>
+    </li>
+    <li>「研究歷程發表」要交哪兩項產出？
+      <details><summary>看答案</summary><p>研究歷程影片（微電影）與專題成果專刊（作品集）。</p></details>
+    </li>
+  </ol>
+
+  <h3 id="p6-3">6.3 名詞小辭典</h3>
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 7">讀文獻、寫計畫、上台報告時最常卡住的十二個詞</caption>
+      <thead><tr><th>名詞</th><th>一句話解釋</th></tr></thead>
+      <tbody>
+        <tr><td><strong>假說</strong></td><td>可以被實驗否證的預測，通常寫成「如果……則……」。</td></tr>
+        <tr><td><strong>操作型定義</strong></td><td>把抽象的現象變成「用什麼工具、量什麼單位」的具體說法。</td></tr>
+        <tr><td><strong>對照組</strong></td><td>不接受實驗處理的一組，用來確認「效果真的來自處理」。</td></tr>
+        <tr><td><strong>控制變因</strong></td><td>除了自變數以外，必須維持相同的所有條件。</td></tr>
+        <tr><td><strong>重複與樣本數</strong></td><td>同一處理做多次、多個個體，才能判斷差異不是偶然。</td></tr>
+        <tr><td><strong>前驅實驗</strong></td><td>正式實驗前的小規模測試，用來確認方法可行、調整流程。</td></tr>
+        <tr><td><strong>文獻矩陣</strong></td><td>把多篇文獻的作者、方法、結果排成表格，方便横向比較。</td></tr>
+        <tr><td><strong>研究計畫書</strong></td><td>實驗的施工圖：背景、問題、假說、材料、方法、時程、經費、參考文獻。</td></tr>
+        <tr><td><strong>實驗日誌</strong></td><td>當場手寫的原始紀錄，含日期、步驟、數據、異常與解決方法。</td></tr>
+        <tr><td><strong>同儕回饋</strong></td><td>同學在報告時給的建議；課程把「互相回饋」列為正式活動。</td></tr>
+        <tr><td><strong>海報口試</strong></td><td>站在海報前接受評審提問，考的是你能不能即時說明與承認限制。</td></tr>
+        <tr><td><strong>備審資料</strong></td><td>升學時呈現學習成果的文件；專題的報告、海報、影片都是素材。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="p6-4">6.4 常見問題 Q&amp;A</h3>
+  <details><summary>Q1 開學兩週了還沒有題目，怎麼辦？</summary><p>先做「減法」：從校園或生活周邊列出十個你覺得奇怪的現象，刪掉不能測量的，剩下的拿去和老師討論。簡報的設計本來就允許你在期限內來回修改，但不要空等。</p></details>
+  <details><summary>Q2 老師說我的題目太大，要怎麼縮？</summary><p>把「對象」縮小（一種生物）、把「變因」縮小（一個環境因子）、把「時間」縮小（一個季節）。縮到「一學期內能收 30 個樣本、做 3 次重複」就差不多了。</p></details>
+  <details><summary>Q3 找不到教授指導怎麼辦？</summary><p>三條備案：申請研究獎助計畫（中學生獎助、科教館專題）、使用學校或社區現有器材、把題目改成不需要那台儀器也能回答的版本。先寄 email 再打電話，附一頁構想。</p></details>
+  <details><summary>Q4 20 篇文獻讀不完？</summary><p>不要每篇都從第一頁讀。先讀摘要與圖表，再讀方法與討論第一段；讀完立刻填進矩陣表。讀 20 篇的重點是「比較」，不是「讀完」。</p></details>
+  <details><summary>Q5 實驗做不出預期結果？</summary><p>先確認三件事：對照組是否正確、測量是否穩定、樣本數是否足夠。如果都對，負結果也是結果——把它寫進報告，並討論可能原因。簡報的流程本來就包含「實驗修正」。</p></details>
+  <details><summary>Q6 組員不做事怎麼辦？</summary><p>先回到分工表，把工作拆成「有截止日的小任務」，並在每週研討時公開確認。若仍無改善，及早告訴老師——師徒制裡，老師有責任處理，但需要你先提出事實。</p></details>
+  <details><summary>Q7 家長擔心專題會影響課業？</summary><p>用時間表溝通：把實驗排在課後與假日，段考前一週減量；把「專題也是升學備審素材」說清楚。簡報的設計本來就強調「研究與課業雙贏」。</p></details>
+  <details><summary>Q8 比賽沒入選，是不是白做了？</summary><p>不是。校內科展、小論文、獎助計畫的評審意見，都是下一次修改的依據；而且報告書與海報本身就是備審資料。簡報把「參加競賽」列為學習歷程，而不是成果保證。</p></details>
+  <details><summary>Q9 日誌中斷了一個月，還能補嗎？</summary><p>可以補「回憶版」，但要標註是事後補記，並在下一頁開始恢復當場記錄。國際科展重視的是歷程的可信度，誠實標註比假裝連續更好。</p></details>
+  <details><summary>Q10 可以換題目嗎？</summary><p>可以，但要在「還有時間」的時候。簡報寫明：期限內無法確定或主題無法繼續研究，老師會與你討論後給予其他類型題目。換題的代價是文獻與预實驗要重來，所以要早說。</p></details>
+  <details><summary>Q11 一定要參加國際競賽嗎？</summary><p>不一定。課程要求的是「報名競賽或發表」，國內的校內科展、小論文、北市與全國科展都算。國際賽是選項，通常給已有明確成果的組別。</p></details>
+  <details><summary>Q12 專題對升學真的有幫助嗎？</summary><p>有，但幫助的方式不是「加分」，而是「有東西可講」。簡報 p.78 列出歷屆透過專題成果進入校系的紀錄；面試時，評審問的是你做了什麼、遇到什麼、怎麼解決。</p></details>
+  <details><summary>Q13 想做的題目需要動物實驗，可以嗎？</summary><p>可以，但門檻較高：要說明替代方案、動物來源、飼養與安樂死方式，並取得指導老師與實驗室同意。先讀 3R 原則，再寫計畫書。</p></details>
+  <details><summary>Q14 可以一個人做嗎？</summary><p>可以，簡報允許 1 至 3 人。一個人做的優點是決策快，缺點是所有工作都要自己來；建議至少找一位「外部協助者」幫你看報告、聽你練習。</p></details>
+  <details><summary>Q15 高二下才想認真，來得及嗎？</summary><p>來得及「收尾」，但來不及「重做」。此時最重要的是盤點已有數據、縮小問題、把能回答的部分寫完整，並確保校內科展與成果報告能交出來。</p></details>
+
+  <h3 id="p6-5">6.5 給三種角色的一段話</h3>
+  <div class="howto">
+    <div class="card"><span class="tag">給學生</span><h4>先求有，再求好</h4><p>每週留下一點痕跡：一頁日誌、一張圖、一段討論紀錄。一年半後，這些痕跡會自己長成一份報告。</p></div>
+    <div class="card"><span class="tag">給家長</span><h4>陪伴，但不代做</h4><p>協助交通、同意書與時間安排；不要幫孩子寫計畫書或做圖。研究的價值在於他自己走過一次。</p></div>
+    <div class="card"><span class="tag">給組長</span><h4>當那個記得的人</h4><p>記住截止日、確認器材、在討論前把問題列出來。組長不必最聰明，但要是最可靠的那一個。</p></div>
+  </div>
+</section>
+
+<!-- ============ 7 ============ -->
+<section class="part page" id="p7" data-tab="附錄">
+  <div class="part-head">
+    <span class="part-no">APPENDIX</span>
+    <h2>附錄：章節與簡報頁碼對照表<span class="en">PAGE INDEX</span></h2>
+  </div>
+
+  <p>這份完整版對照原始簡報全部 252 頁，沒有一頁被跳過。下表可以當成「回頭查簡報」的索引：左邊是本文章節，右邊是簡報頁次。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption data-label="表 8">章節 ↔ 簡報頁碼</caption>
+      <thead><tr><th>本文章節</th><th>內容</th><th>簡報頁次</th></tr></thead>
+      <tbody>
+        <tr><td>封面與導讀</td><td>課程名稱、三階段</td><td>p.1</td></tr>
+        <tr><td>1.1 課程目標</td><td>科學態度、研究方法、四種能力</td><td>p.2</td></tr>
+        <tr><td>1.2 課程架構</td><td>年段、學分、能力堆疊</td><td>p.3</td></tr>
+        <tr><td>1.3 三階段相關性</td><td>初探、研究、進階的定位</td><td>p.4–6</td></tr>
+        <tr><td>1.4 課程規劃表</td><td>研究進度、學習檢核、科學比賽</td><td>p.7</td></tr>
+        <tr><td>1.5 十個環節</td><td>實作流程總覽</td><td>p.8</td></tr>
+        <tr><td>2.1 研究小組</td><td>1–3 人、分工、科展人員</td><td>p.9–10</td></tr>
+        <tr><td>2.2 實驗主題</td><td>選題原則、科展規定、選題考慮</td><td>p.11–15</td></tr>
+        <tr><td>2.3 教授指導</td><td>校外實驗室、聯繫方式</td><td>p.16–20</td></tr>
+        <tr><td>2.4 文獻整理</td><td>20 篇、文獻探討整理報告</td><td>p.21–22</td></tr>
+        <tr><td>2.5 實驗規劃</td><td>寒假寫計畫書、可行性</td><td>p.23</td></tr>
+        <tr><td>2.6 實驗進行</td><td>課後假日、實驗加強</td><td>p.24–26</td></tr>
+        <tr><td>2.7 研究主題</td><td>二十二個歷屆題目</td><td>p.27–50</td></tr>
+        <tr><td>2.8 實驗記錄</td><td>日誌、國際科展要求</td><td>p.51–57</td></tr>
+        <tr><td>2.9 尊重生命</td><td>生命教育、死亡處理、普渡</td><td>p.58–62</td></tr>
+        <tr><td>2.10 成果發表</td><td>競賽規定、國內外賽事</td><td>p.63–78</td></tr>
+        <tr><td>2.11 權利義務</td><td>師徒制</td><td>p.79</td></tr>
+        <tr><td>3.1 多元評量</td><td>五個面向、個人與小組</td><td>p.80</td></tr>
+        <tr><td>3.2 競賽歷程</td><td>一年半的比賽時程</td><td>p.81</td></tr>
+        <tr><td>3.3 成果檢核</td><td>七個節點的產出</td><td>p.82</td></tr>
+        <tr><td>4.1 課程教學</td><td>教材、研究方法教學、課堂考試</td><td>p.84–92</td></tr>
+        <tr><td>4.2 師生研討</td><td>每週三節、跨班討論</td><td>p.93–102</td></tr>
+        <tr><td>4.3.1 主題演講</td><td>科展評審與主辦人演講</td><td>p.104–105</td></tr>
+        <tr><td>4.3.2 經驗分享</td><td>畢業生回校分享</td><td>p.106–111</td></tr>
+        <tr><td>4.3.3 校外參訪</td><td>中研院、台大、昆蟲館、國防醫</td><td>p.112–122</td></tr>
+        <tr><td>4.3.4 科展見習</td><td>國際科展、北市科展</td><td>p.123–133</td></tr>
+        <tr><td>4.3.5 野外採集</td><td>校園與內湖周邊生態觀察</td><td>p.134–149</td></tr>
+        <tr><td>4.3.6 營隊活動</td><td>棲蘭、藻礁、八煙、馬崗</td><td>p.150–160</td></tr>
+        <tr><td>4.4.1 計畫報告</td><td>高一下期末</td><td>p.162–170</td></tr>
+        <tr><td>4.4.2 進度報告</td><td>高二上初</td><td>p.171–176</td></tr>
+        <tr><td>4.4.3 成果發表</td><td>高二上末</td><td>p.177–184</td></tr>
+        <tr><td>4.4.4 校內科展</td><td>多屆比賽與公開展覽</td><td>p.185–219</td></tr>
+        <tr><td>4.4.5 資優發表</td><td>對外校發表</td><td>p.220–226</td></tr>
+        <tr><td>4.4.6 全校大成發</td><td>各領域專題成果</td><td>p.227–230</td></tr>
+        <tr><td>4.4.7 研究歷程</td><td>微電影、期末聚餐</td><td>p.231–239</td></tr>
+        <tr><td>4.4.8 成果報告書</td><td>報告書實拍</td><td>p.240–243</td></tr>
+        <tr><td>4.4.9 結業</td><td>畢業禮物、師生情誼</td><td>p.244–249</td></tr>
+        <tr><td>5 資源與結語</td><td>Classroom、相簿、LINE、新聞、結語</td><td>p.250–252</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="toc-note">註：頁碼以《生物專題教學內容 2026》PDF 的頁序為準；同一頁若有多張照片，圖說以該頁的標題文字為準，未標文字者以章節名稱代替。</p>
+
+  <h3 id="p7-2">附錄 B：全 252 頁速查索引</h3>
+  <p>以下把簡報每一頁的最主要文字列出來。你可以用它快速定位：「我記得有一頁在講某某，到底是第幾頁？」找到頁次後，再回到上面的章節讀完整說明。</p>
+  <!--PAGEINDEX-->
+  <p class="toc-note">未標文字者為純照片頁，已收錄於對應章節的圖片區。</p>
+</section>
+
+<footer>
+  <p><strong>資料來源</strong>　本文依《生物專題教學內容 2026》課程簡報（252 頁）逐頁整理，文字涵蓋全部頁面，照片與圖表共 {{PHOTOS}} 張，並補充一般科學研究方法的說明。課程規定、時程與學分結構以學校正式公告及授課教師說明為準。</p>
+  <p><strong>圖片來源</strong>　所有照片與圖表均取自上述課程簡報，為歷屆生物專題課程紀錄，僅供課堂學習與教學使用。若照片中的同學或家長不願公開，請告知授課教師，將立即移除。</p>
+  <p><strong>版本</strong>　完整版（對照 p.1–p.252）｜2026 年 12 月｜麗山高中生物科・生物專題研究課程</p>
+</footer>
+
+</main>
+
+<div id="lb"><span class="x">×</span><img alt=""><div class="cap"></div></div>
+<a href="#" class="top" id="top" aria-label="回到頂端">↑</a>
+
+<script src="app.js"></script>
+</body>
+</html>
