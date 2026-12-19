@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>生物科學專題研究・完整版｜麗山高中研方專題課程全紀錄</title>
+<link rel="icon" type="image/jpeg" href="images/lssh_bio_logo.jpg">
 <meta name="description" content="麗山高中生物專題研究課程完整版教學文章：對照 252 頁課程簡報，收錄全部文字與 410 張照片與圖表，含十大實作環節、研究主題、發表與競賽、評量、檢核表與自我測驗。">
 <style>
 :root{
@@ -35,13 +36,6 @@ img{max-width:100%;display:block}
 .hero p.lead{max-width:760px;color:#e6f0eb;font-size:16px;line-height:1.95;margin:0 0 26px}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{font-size:13px;padding:5px 13px;border:1px solid rgba(255,255,255,.34);border-radius:999px;color:#f3f7f4;background:rgba(255,255,255,.07)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.hero-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;border:0;transition:transform .15s,background .15s,box-shadow .15s;box-shadow:0 4px 14px rgba(0,0,0,.22)}
-.hero-btn:hover{transform:translateY(-1px);border-bottom:0;box-shadow:0 6px 18px rgba(0,0,0,.28)}
-.hero-btn.primary{background:var(--amber);color:#fff}
-.hero-btn.primary:hover{background:#c68432}
-.hero-btn.secondary{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(4px)}
-.hero-btn.secondary:hover{background:rgba(255,255,255,.24);border-bottom:1px solid rgba(255,255,255,.45)}
 
 /* layout */
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
@@ -195,7 +189,7 @@ footer strong{color:#3c4a4e}
 @page{size:A4;margin:14mm 13mm}
 @media print{
   body{background:#fff;font-size:10pt;line-height:1.6;color:#000}
-  #bar,nav.toc,.top,.chips,.hero-actions,#lb{display:none!important}
+  #bar,nav.toc,.top,.chips,#lb{display:none!important}
   .layout{display:block}.wrap{padding:0}
   .hero{background:#fff!important;color:#000;border-bottom:2.5pt solid #0e5c4a}
   .hero-inner{padding:0 0 10pt}
@@ -232,7 +226,17 @@ footer strong{color:#3c4a4e}
 body{font-size:calc(17px * var(--fs))}
 .topbar{position:sticky;top:0;z-index:80;background:rgba(251,249,244,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .tb-row{max-width:var(--maxw);margin:0 auto;padding:7px 22px 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
-.brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;white-space:nowrap;color:#183b33;letter-spacing:.02em;order:1}
+.brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;white-space:nowrap;color:#183b33;letter-spacing:.02em;order:1;display:inline-flex;align-items:center;gap:8px}
+.brand-logo-mini{height:28px;width:auto;background:#fff;padding:2px 4px;border-radius:6px;border:1px solid #dfd8ca;display:block}
+.hero-top-flex{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.hero-text{flex:1;min-width:280px}
+.hero-logo-card{flex:none;background:#fff;padding:10px 14px;border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.35)}
+.hero-logo-card img{width:148px;height:auto;display:block}
+.hero-teachers{display:inline-flex;align-items:center;gap:6px;margin:0 0 18px;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);color:#fff;font-size:14.5px;font-weight:600}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.footer-logo{height:38px;width:auto;background:#fff;padding:3px 6px;border-radius:8px;border:1px solid var(--line);display:block}
+.footer-teachers-line{margin:0;color:#2c383d;font-size:14px}
+@media (max-width:720px){.hero-logo-card img{width:112px}}
 .brand .b2{font-size:10.5px;color:#8a7a5c;border:1px solid #ddd2bd;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px;font-family:"Noto Sans TC",sans-serif;font-weight:500}
 .tb-note{order:1;font-size:12px;color:#8a7a5c;letter-spacing:.02em;white-space:nowrap}
 .tabs{display:flex;gap:3px;overflow-x:auto;flex:1 0 100%;order:3;min-width:0;scrollbar-width:none;padding:2px 0 4px}
@@ -402,8 +406,8 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
 
 <div class="topbar" id="topbar">
   <div class="tb-row">
-    <div class="brand">生物科學專題研究<span class="b2">完整版</span></div>
-    <span class="tb-note">8 章・252 頁・410 張照片</span>
+    <div class="brand"><img class="brand-logo-mini" src="images/lssh_bio_logo.jpg" alt="麗山生物 LSSH BIO 圖案"><span>生物科學專題研究<span class="b2">完整版</span></span></div>
+    <span class="tb-note">8 章・252 頁・林獻升老師、郭瓊華老師</span>
     <div class="tabs" id="tabs" role="tablist" aria-label="章節分頁"></div>
     <div class="tools">
       <div class="searchbox">
@@ -411,13 +415,13 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
         <input id="q" type="search" placeholder="搜尋關鍵字…" autocomplete="off" aria-label="搜尋文章關鍵字">
         <button id="qclear" class="qclear" type="button" aria-label="清除搜尋" hidden>×</button>
       </div>
-      <div class="fontctl" role="group" aria-label="字級調整">
-        <button id="fsDown" type="button" aria-label="縮小字級">A−</button>
-        <button id="fsPct" class="pct" type="button" aria-label="重設字級">100%</button>
-        <button id="fsUp" type="button" aria-label="放大字級">A＋</button>
-      </div>
-      <button id="fsBtn" class="tbtn" type="button" aria-label="切換全螢幕">全螢幕</button>
       <button id="outlineBtn" class="tbtn" type="button" aria-label="開啟目錄" aria-expanded="false">目錄</button>
+      <div class="fontctl" role="group" aria-label="字級調整">
+        <button id="fsDown" type="button" aria-label="縮小字級">A− 縮小</button>
+        <button id="fsPct" class="pct" type="button" aria-label="重設字級">100%</button>
+        <button id="fsUp" type="button" aria-label="放大字級">A＋ 放大</button>
+      </div>
+      <button id="fsBtn" class="tbtn" type="button" aria-label="切換全螢幕">⛶ 全螢幕</button>
     </div>
   </div>
   <div class="panel" id="results" hidden></div>
@@ -426,19 +430,23 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
 
 <header class="hero" id="hero">
   <div class="hero-inner">
-    <div class="kicker">臺北市立麗山高中・研方專題校本課程・完整版</div>
-    <h1>生物科學專題研究</h1>
-    <p class="sub">從一個好奇，到一份能被檢驗的研究成果</p>
+    <div class="hero-top-flex">
+      <div class="hero-text">
+        <div class="kicker">臺北市立麗山高中・研方專題校本課程・完整版</div>
+        <h1>生物科學專題研究</h1>
+        <p class="sub">從一個好奇，到一份能被檢驗的研究成果</p>
+        <p class="hero-teachers">授課／指導教師：林獻升老師、郭瓊華老師</p>
+      </div>
+      <div class="hero-logo-card">
+        <img src="images/lssh_bio_logo.jpg" alt="麗山高中生物科 LSSH BIO 吉祥物圖案">
+      </div>
+    </div>
     <p class="lead">這一版把 252 頁課程簡報從頭到尾讀完、重寫、補齊：每一頁的文字都收進來，每一張照片都放上去，並在每個段落標出對應的簡報頁碼（如 <span class="pg" style="color:#f6e3b6;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.08)">p.28</span>），讓你可以一邊讀、一邊回頭核對原始簡報。全文分成七個部分：導讀、課程設計、十個實作環節、評量、教學歷程、資源，最後是可直接使用的檢核表與自我測驗；附錄再把 252 頁逐頁列成索引。</p>
     <div class="chips">
       <span class="chip">對照 252 頁簡報</span>
       <span class="chip">410 張照片與圖表</span>
       <span class="chip">七個部分・32 節</span>
       <span class="chip">預習／複習／備審皆可用</span>
-    </div>
-    <div class="hero-actions">
-      <a class="hero-btn primary" href="https://froglssh.github.io/lssh-bio-research-teaching-2026/" target="_blank" rel="noopener">🔊 有聲導覽簡報（252 頁）</a>
-      <a class="hero-btn secondary" href="https://youtu.be/PNZFFtdLJHE" target="_blank" rel="noopener">▶ 觀看教學影片（YouTube）</a>
     </div>
   </div>
 </header>
@@ -1121,8 +1129,6 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
   <h3 id="p5-1">5.1 課程的雲端資源</h3>
   <p>簡報最後把課程使用的三個平台列出來，開學時會公布連結與代碼：</p>
   <ul>
-    <li><b>有聲導覽簡報（252 頁）：</b><a href="https://froglssh.github.io/lssh-bio-research-teaching-2026/" target="_blank" rel="noopener">https://froglssh.github.io/lssh-bio-research-teaching-2026/</a>（含逐頁語音旁白與文字稿，支援自動播放與全螢幕）。</li>
-    <li><b>教學影片（YouTube）：</b><a href="https://youtu.be/PNZFFtdLJHE" target="_blank" rel="noopener">https://youtu.be/PNZFFtdLJHE</a>（完整教學影片版）。</li>
     <li><b>Google Classroom：</b>課程代碼與教材公告（代碼由授課教師於課堂提供）。</li>
     <li><b>Google 相簿：</b>專題研究課程班級群組、專題研究實驗小組群組（活動照片與紀錄）。</li>
     <li><b>LINE 群組：</b>專題研究課程班級群組、專題研究實驗小組群組（臨時通知與討論）。</li>
@@ -1395,6 +1401,10 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
 </section>
 
 <footer>
+  <div class="footer-brand">
+    <img class="footer-logo" src="images/lssh_bio_logo.jpg" alt="麗山生物 LSSH BIO 圖案">
+    <p class="footer-teachers-line"><strong>授課／指導教師</strong>　林獻升老師、郭瓊華老師（臺北市立麗山高中生物科）</p>
+  </div>
   <p><strong>資料來源</strong>　本文依《生物專題教學內容 2026》課程簡報（252 頁）逐頁整理，文字涵蓋全部頁面，照片與圖表共 410 張，並補充一般科學研究方法的說明。課程規定、時程與學分結構以學校正式公告及授課教師說明為準。</p>
   <p><strong>圖片來源</strong>　所有照片與圖表均取自上述課程簡報，為歷屆生物專題課程紀錄，僅供課堂學習與教學使用。若照片中的同學或家長不願公開，請告知授課教師，將立即移除。</p>
   <p><strong>版本</strong>　完整版（對照 p.1–p.252）｜2026 年 12 月｜麗山高中生物科・生物專題研究課程</p>

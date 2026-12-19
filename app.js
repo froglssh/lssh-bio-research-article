@@ -355,7 +355,7 @@
     }
   });
   document.addEventListener('fullscreenchange', function () {
-    fsBtn.textContent = document.fullscreenElement ? '退出全螢幕' : '全螢幕';
+    fsBtn.textContent = document.fullscreenElement ? '⤫ 退出全螢幕' : '⛶ 全螢幕';
   });
 
   /* ---------- 快捷鍵 ---------- */
