@@ -35,6 +35,13 @@ img{max-width:100%;display:block}
 .hero p.lead{max-width:760px;color:#e6f0eb;font-size:16px;line-height:1.95;margin:0 0 26px}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{font-size:13px;padding:5px 13px;border:1px solid rgba(255,255,255,.34);border-radius:999px;color:#f3f7f4;background:rgba(255,255,255,.07)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.hero-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;border:0;transition:transform .15s,background .15s,box-shadow .15s;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.hero-btn:hover{transform:translateY(-1px);border-bottom:0;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.hero-btn.primary{background:var(--amber);color:#fff}
+.hero-btn.primary:hover{background:#c68432}
+.hero-btn.secondary{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(4px)}
+.hero-btn.secondary:hover{background:rgba(255,255,255,.24);border-bottom:1px solid rgba(255,255,255,.45)}
 
 /* layout */
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
@@ -188,7 +195,7 @@ footer strong{color:#3c4a4e}
 @page{size:A4;margin:14mm 13mm}
 @media print{
   body{background:#fff;font-size:10pt;line-height:1.6;color:#000}
-  #bar,nav.toc,.top,.chips,#lb{display:none!important}
+  #bar,nav.toc,.top,.chips,.hero-actions,#lb{display:none!important}
   .layout{display:block}.wrap{padding:0}
   .hero{background:#fff!important;color:#000;border-bottom:2.5pt solid #0e5c4a}
   .hero-inner{padding:0 0 10pt}
@@ -428,6 +435,10 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
       <span class="chip">{{PHOTOS}} 張照片與圖表</span>
       <span class="chip">七個部分・32 節</span>
       <span class="chip">預習／複習／備審皆可用</span>
+    </div>
+    <div class="hero-actions">
+      <a class="hero-btn primary" href="https://froglssh.github.io/lssh-bio-research-teaching-2026/" target="_blank" rel="noopener">🔊 有聲導覽簡報（252 頁）</a>
+      <a class="hero-btn secondary" href="https://youtu.be/PNZFFtdLJHE" target="_blank" rel="noopener">▶ 觀看教學影片（YouTube）</a>
     </div>
   </div>
 </header>
@@ -1090,6 +1101,8 @@ figure.diagram{margin:22px 0 28px;background:#fff;border:1px solid var(--line);b
   <h3 id="p5-1">5.1 課程的雲端資源</h3>
   <p>簡報最後把課程使用的三個平台列出來，開學時會公布連結與代碼：</p>
   <ul>
+    <li><b>有聲導覽簡報（252 頁）：</b><a href="https://froglssh.github.io/lssh-bio-research-teaching-2026/" target="_blank" rel="noopener">https://froglssh.github.io/lssh-bio-research-teaching-2026/</a>（含逐頁語音旁白與文字稿，支援自動播放與全螢幕）。</li>
+    <li><b>教學影片（YouTube）：</b><a href="https://youtu.be/PNZFFtdLJHE" target="_blank" rel="noopener">https://youtu.be/PNZFFtdLJHE</a>（完整教學影片版）。</li>
     <li><b>Google Classroom：</b>課程代碼與教材公告（代碼由授課教師於課堂提供）。</li>
     <li><b>Google 相簿：</b>專題研究課程班級群組、專題研究實驗小組群組（活動照片與紀錄）。</li>
     <li><b>LINE 群組：</b>專題研究課程班級群組、專題研究實驗小組群組（臨時通知與討論）。</li>
